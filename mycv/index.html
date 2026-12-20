@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ali Elfatih — CV</title>
+    <meta name="description" content="Pure, ATS-compatible Curriculum Vitae of Ali Elfatih." />
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/tokens.css?v=5" />
+    <link rel="stylesheet" href="../css/cv.css?v=5" />
+    <style>
+      *, *::before, *::after {
+        box-sizing: border-box;
+      }
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #f1f5f9;
+        color: #111827;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      .pure-cv-root {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        padding: 28px 16px;
+      }
+      .pure-cv-root .cv-paper {
+        min-height: auto;
+      }
+      .pure-cv-root .cv-paper.paper-letter {
+        max-width: 816px;
+      }
+      .pure-cv-root .cv-paper.paper-a4 {
+        max-width: 794px;
+      }
+      .pure-cv-root h1,
+      .pure-cv-root h2,
+      .pure-cv-root p,
+      .pure-cv-root ul {
+        margin-top: 0;
+      }
+      .pure-cv-root p {
+        margin-bottom: 0;
+      }
+      @media (max-width: 640px) {
+        .pure-cv-root {
+          padding: 0;
+          background: #ffffff;
+        }
+        .pure-cv-root .cv-paper {
+          box-shadow: none;
+          border-radius: 0;
+          padding: 24px 20px;
+        }
+      }
+      @media print {
+        html, body, .pure-cv-root {
+          background: #ffffff !important;
+          padding: 0 !important;
+          min-height: 0 !important;
+          display: block !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="pure-cv-root" id="pure-cv-root" aria-label="Curriculum Vitae"></main>
+    <script type="module" src="../js/mycv.js?v=5"></script>
+  </body>
+</html>

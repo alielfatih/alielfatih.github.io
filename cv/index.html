@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ATS CV Viewer — Ali Elfatih</title>
+    <meta name="description" content="Clean, ATS-compatible Curriculum Vitae viewer with instant PDF 1.4 export, print layout, and profession preset support." />
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("ae_theme_pref");
+          if (t !== "light" && t !== "dark") {
+            t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          document.documentElement.setAttribute("data-theme", t);
+          var l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("ae_lang_pref") || "en";
+          if (l !== "ar" && l !== "en") l = "en";
+          document.documentElement.lang = l;
+          document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../css/tokens.css?v=5" />
+    <link rel="stylesheet" href="../css/base.css?v=5" />
+    <link rel="stylesheet" href="../css/cv.css?v=5" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip.cv">Skip to CV</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <path d="M11 52.5L31.5 32" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" />
+              <path d="M29.2 29.7L50.5 8.5C53.8 14.8 52.2 23.8 45.2 30.8C41.4 34.6 36.8 36.3 32.3 35.4Z" fill="currentColor" fill-opacity="0.32" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+              <path d="M32 50H37.2L39.8 44.5L43.2 54.5L46 48.2L47.8 50H54" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-meta">
+            <span data-i18n="brand.name">Ali Elfatih</span>
+            <span class="brand-sub" data-i18n="brand.subCv">ATS CV Studio</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" data-site-nav aria-label="Primary">
+          <a class="nav-link" href="../" data-i18n="nav.portfolio">Portfolio</a>
+          <a class="nav-link is-active" href="../cv/" data-i18n="nav.cvViewer">CV Viewer</a>
+          <a class="nav-link" href="../cv-editor/" data-i18n="nav.cvBuilder">CV Builder</a>
+          <a class="nav-link" href="../cv-parser/" data-i18n="nav.cvParser">CV Parser</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="lang-btn" data-lang-toggle aria-label="Switch language to Arabic">عربي</button>
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle color theme">
+            <span data-theme-icon></span>
+          </button>
+          <a class="btn btn-secondary btn-sm btn-cv-cta" href="../cv-editor/" data-i18n="nav.editCv">Edit CV</a>
+          <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="container cv-page-shell">
+      <div class="cv-subnav" role="tablist" aria-label="CV Studio routes">
+        <a class="is-active" href="../cv/" data-i18n="subnav.viewCv">View CV</a>
+        <a href="/mycv/" target="_blank" rel="noopener noreferrer" data-pure-cv-link data-i18n="subnav.pureCv">Pure ATS CV ↗</a>
+        <a href="../cv-editor/" data-i18n="subnav.buildEdit">Build / Edit CV</a>
+        <a href="../cv-parser/" data-i18n="subnav.importParse">Import / Parse PDF</a>
+      </div>
+
+      <div class="cv-toolbar">
+        <div class="cv-toolbar-title">
+          <h1 id="viewer-page-title" data-i18n="cv.title">ATS Curriculum Vitae Viewer</h1>
+          <div class="cv-toolbar-sub" id="viewer-source-label" data-i18n="cv.loading">Loading CV…</div>
+        </div>
+        <div class="cv-toolbar-actions">
+          <a class="btn btn-dev btn-sm" id="viewer-switch-source-btn" href="../cv/?source=draft" hidden></a>
+          <button type="button" class="btn btn-primary" id="download-pdf-btn">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span data-i18n="cv.downloadPdf">Download ATS PDF</span>
+          </button>
+          <button type="button" class="btn btn-secondary" id="print-cv-btn" data-i18n="cv.print">Print</button>
+          <a class="btn btn-secondary" href="/mycv/" target="_blank" rel="noopener noreferrer" id="open-pure-cv-btn" data-pure-cv-link data-i18n="cv.pureCv">Pure CV ↗</a>
+          <button type="button" class="btn btn-secondary" id="download-json-btn" data-i18n="cv.exportJson">Export JSON</button>
+          <button type="button" class="btn btn-ghost" id="copy-link-btn" data-i18n="cv.copyPureLink">Copy Pure Link</button>
+        </div>
+      </div>
+
+      <div class="viewer-layout">
+        <div class="cv-paper-wrap" id="cv-viewer-container">
+          <div style="padding:3rem;color:var(--text-muted);" data-i18n="cv.loading">Rendering CV…</div>
+        </div>
+
+        <aside class="viewer-sidebar" aria-label="ATS tools and settings">
+          <div class="side-panel">
+            <h3 data-i18n="cv.atsReadiness">ATS Readiness</h3>
+            <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:0.65rem;">
+              <span class="mono tabular" dir="ltr" id="ats-score-value" style="font-size:1.75rem;font-weight:700;color:var(--accent-text);">--</span>
+              <span class="badge badge-teal" id="ats-score-badge" data-i18n="cv.checking">Checking</span>
+            </div>
+            <ul class="ats-checks" id="ats-checks-list"></ul>
+          </div>
+
+          <div class="side-panel">
+            <h3 data-i18n="cv.displayExport">Display &amp; Export</h3>
+            <div style="display:flex;flex-direction:column;gap:0.75rem;">
+              <div class="field">
+                <label for="paper-size-select" data-i18n="cv.paperSize">Paper Size</label>
+                <select id="paper-size-select" class="select">
+                  <option value="a4" data-i18n="cv.paperA4">A4 (210 × 297 mm)</option>
+                  <option value="letter" data-i18n="cv.paperLetter">US Letter (8.5 × 11 in)</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="font-style-select" data-i18n="cv.typography">Typography</label>
+                <select id="font-style-select" class="select">
+                  <option value="sans" data-i18n="cv.fontSans">Clean Sans (Helvetica / Inter)</option>
+                  <option value="serif" data-i18n="cv.fontSerif">Academic Serif (Times / Georgia)</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="side-panel">
+            <h3 data-i18n="cv.switchPreset">Switch CV Preset</h3>
+            <div style="display:flex;flex-direction:column;gap:0.45rem;" id="quick-preset-list"></div>
+            <button type="button" class="btn btn-sm btn-ghost" id="viewer-reset-btn" style="margin-top:0.65rem;width:100%;" data-i18n="cv.resetDefault">
+              Reset to Default CV
+            </button>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script type="module" src="../js/cv-viewer.js?v=5"></script>
+  </body>
+</html>

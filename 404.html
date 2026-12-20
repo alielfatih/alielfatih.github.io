@@ -1,25 +1,106 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Page not found</title>
-<style>
-:root{color-scheme:light dark}
-body{margin:0;min-height:100vh;display:grid;place-items:center;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f6f4ef;color:#26292f}
-@media(prefers-color-scheme:dark){body{background:#16191e;color:#dde0e5}}
-main{max-width:420px;padding:24px;text-align:center}
-h1{font-size:1.4rem;margin:0 0 8px}p{margin:0 0 16px;opacity:.8}
-a{display:inline-block;padding:10px 18px;border-radius:14px;background:#3f6fb5;color:#fff;text-decoration:none;font-weight:600}
-</style></head><body>
-<main id="m"><h1>Page not found</h1><p>This address doesn't exist.</p><a href="/McQuiz/">Open McQuiz</a></main>
-<script>
-/* Add the exact names of your project repos here. URLs are case-sensitive after the domain. */
-const apps=["McQuiz"];
-const seg=location.pathname.split("/")[1]||"";
-const m=apps.find(a=>a.toLowerCase()===seg.toLowerCase());
-if(m&&m!==seg){
-  document.getElementById("m").innerHTML="<h1>Redirecting…</h1>";
-  location.replace("/"+m+location.pathname.slice(seg.length+1)+location.search+location.hash);
-}
-</script>
-</body></html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Page Not Found — Ali Elfatih</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f6f9fb;
+        --surface: #ffffff;
+        --text: #0f172a;
+        --muted: #64748b;
+        --border: #dde6ee;
+        --accent: #0f766e;
+        --accent-soft: #e6f7f5;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #08111b;
+          --surface: #101d2d;
+          --text: #e6edf5;
+          --muted: #8496ad;
+          --border: #1e3148;
+          --accent: #2dd4bf;
+          --accent-soft: rgba(45, 212, 191, 0.12);
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        padding: 1.5rem;
+        background: var(--bg);
+        color: var(--text);
+        font: 16px/1.55 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      }
+      main {
+        width: min(460px, 100%);
+        padding: 2rem;
+        border-radius: 18px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        text-align: center;
+      }
+      .code {
+        display: inline-block;
+        padding: 0.25rem 0.7rem;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font: 600 0.78rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+        margin-bottom: 0.85rem;
+      }
+      h1 { margin: 0 0 0.5rem; font-size: 1.45rem; }
+      p { margin: 0 0 1.35rem; color: var(--muted); }
+      .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.55rem; }
+      a {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.62rem 1.05rem;
+        border-radius: 10px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        text-decoration: none;
+        border: 1px solid var(--border);
+        color: var(--text);
+      }
+      a.primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
+      }
+      @media (prefers-color-scheme: dark) {
+        a.primary { color: #06211e; }
+      }
+    </style>
+  </head>
+  <body>
+    <main id="m">
+      <span class="code">HTTP 404</span>
+      <h1>Page not found</h1>
+      <p>This route doesn't exist or may have moved. Jump back to a valid page below.</p>
+      <div class="actions">
+        <a class="primary" href="/">Portfolio</a>
+        <a href="/cv/">ATS CV Viewer</a>
+        <a href="/cv-editor/">CV Builder</a>
+        <a href="/McQuiz/">Open McQuiz</a>
+      </div>
+    </main>
+    <script>
+      /* Preserve case-insensitive redirects for GitHub Pages project repos and CV Studio routes. */
+      const apps = ["McQuiz", "cv", "mycv", "cv-editor", "cv-parser"];
+      const seg = location.pathname.split("/")[1] || "";
+      const m = apps.find((a) => a.toLowerCase() === seg.toLowerCase());
+      if (m && m !== seg) {
+        document.getElementById("m").innerHTML = "<h1>Redirecting…</h1>";
+        location.replace("/" + m + location.pathname.slice(seg.length + 1) + location.search + location.hash);
+      }
+    </script>
+  </body>
+</html>

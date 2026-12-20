@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#115E59"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)"/>
+  <!-- Precision surgical #10 scalpel handle -->
+  <path d="M11 52.5L31.5 32" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <path d="M15.5 48L24 39.5" stroke="#99F6E4" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Precision curved surgical blade -->
+  <path d="M29.2 29.7L50.5 8.5C53.8 14.8 52.2 23.8 45.2 30.8C41.4 34.6 36.8 36.3 32.3 35.4Z" fill="#CCFBF1" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Clean ECG pulse line accent -->
+  <path d="M32 50H37.2L39.8 44.5L43.2 54.5L46 48.2L47.8 50H54" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,273 @@
+{
+  "schemaVersion": "1.0.0",
+  "meta": {
+    "presetId": "medical-software",
+    "updatedAt": "2026-12-19",
+    "paperSize": "a4",
+    "cvFont": "sans"
+  },
+  "profile": {
+    "fullName": "Ali Elfatih",
+    "shortName": "AE",
+    "headline": "Medical Student & Software Developer",
+    "tagline": "Bridging clinical insight with reliable, modular software engineering.",
+    "summary": "I'm Ali Elfatih, a medical student and software developer bridging healthcare and technology. I build clean, open-source web applications using Python and Django designed to solve real-world problems with reliable, modular code.",
+    "cvSummary": "Medical student and software developer bridging healthcare and technology. Experienced in building clean, open-source web applications with Python and Django, focused on reliable architecture, modular code, and practical clinical and educational tools.",
+    "location": "Remote / Worldwide",
+    "availability": {
+      "status": "available",
+      "label": "Open to HealthTech & open-source collaborations",
+      "details": "Available for Python/Django engineering, clinical tool prototyping, and medical education software."
+    },
+    "contact": {
+      "email": "alixannu01@gmail.com",
+      "phone": "",
+      "website": "https://alielfatih.github.io",
+      "github": "https://github.com/alielfatih",
+      "linkedin": "https://linkedin.com/in/alielfatih",
+      "telegram": "@alielfatih",
+      "telegramUrl": "https://t.me/alielfatih"
+    },
+    "highlights": [
+      {
+        "code": "DISC-01",
+        "label": "Dual Focus",
+        "value": "Medicine + Dev",
+        "detail": "Clinical training & full-stack engineering"
+      },
+      {
+        "code": "CORE-02",
+        "label": "Primary Stack",
+        "value": "Python / Django",
+        "detail": "Modular web apps & clean APIs"
+      },
+      {
+        "code": "DIST-03",
+        "label": "Ethos",
+        "value": "Open Source",
+        "detail": "Readable, maintainable, accessible code"
+      },
+      {
+        "code": "DOC-04",
+        "label": "CV System",
+        "value": "ATS-Ready PDF",
+        "detail": "Structured JSON with round-trip editing"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "proj-mcquiz",
+      "title": "McQuiz",
+      "category": "HealthTech",
+      "status": "Live",
+      "year": "Active",
+      "summary": "An interactive multiple-choice question platform hosted on GitHub Pages, built to support active recall, focused exam preparation, and streamlined self-testing.",
+      "problem": "Students preparing for high-volume medical and technical exams need a fast, distraction-free way to drill MCQs directly from any device without heavy setup.",
+      "approach": "Designed a lightweight static-first web interface hosted at /McQuiz/ with instant client-side feedback, clean visual hierarchy, and mobile-friendly interactions.",
+      "outcomes": [
+        "Deployed directly on GitHub Pages for zero-friction access",
+        "Supports fast, responsive study sessions on mobile and desktop",
+        "Open-source foundation ready for expanding question banks"
+      ],
+      "tags": ["JavaScript", "HTML", "CSS", "Medical Education", "GitHub Pages"],
+      "liveUrl": "https://alielfatih.github.io/McQuiz/",
+      "repoUrl": "https://github.com/alielfatih/McQuiz",
+      "featured": true
+    },
+    {
+      "id": "proj-ats-cv",
+      "title": "Portfolio & ATS CV Studio",
+      "category": "Tools",
+      "status": "Live",
+      "year": "2026",
+      "summary": "A centralized JSON-driven portfolio paired with a profession-agnostic ATS CV viewer, modular builder, and client-side PDF generator and round-trip parser.",
+      "problem": "Developers and medical trainees often maintain separate portfolio pages and CV documents, while canvas-exported PDFs break Applicant Tracking Systems (ATS) and cannot be re-edited later.",
+      "approach": "Architected a unified JSON schema powering the portfolio (/), clean CV viewer (/cv/), modular builder (/cv-editor/), and PDF parser (/cv-parser/) with a pure client-side PDF 1.4 text writer and embedded JSON metadata for lossless re-import.",
+      "outcomes": [
+        "Zero backend required — runs completely in the browser on GitHub Pages",
+        "Generates selectable, linear-order, ATS-parseable PDFs with standard fonts",
+        "Supports Medical, Software Engineering, Academic, and Custom CV presets"
+      ],
+      "tags": ["JavaScript", "PDF 1.4", "JSON Schema", "ATS", "CSS", "HTML"],
+      "liveUrl": "/cv/",
+      "repoUrl": "https://github.com/alielfatih/alielfatih.github.io",
+      "featured": true
+    },
+    {
+      "id": "proj-django-core",
+      "title": "Modular Django Web Applications",
+      "category": "Web Apps",
+      "status": "Ongoing",
+      "year": "Active",
+      "summary": "Open-source backend and full-stack web architectures powered by Python and Django, emphasizing separation of concerns, clean data modeling, and maintainable deployments.",
+      "problem": "Real-world healthcare and community web tools frequently grow brittle when business logic, templates, and data validation are tightly coupled.",
+      "approach": "Built reusable project patterns using Django apps, structured relational models, RESTful endpoints, SQL querying, and clean server-rendered templates paired with progressive JavaScript.",
+      "outcomes": [
+        "Consistent, modular codebase structure for rapid iteration",
+        "Clean validation and clear separation between data and presentation",
+        "Documented open-source repositories on GitHub"
+      ],
+      "tags": ["Python", "Django", "SQL", "REST API", "HTML", "CSS"],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/alielfatih",
+      "featured": true
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "sg-frameworks",
+      "title": "Web Frameworks",
+      "badge": "Primary",
+      "description": "Core backend and web application development stack.",
+      "skills": [
+        { "name": "Python", "level": "Core", "keywords": ["scripting", "backend", "automation", "data", "django"] },
+        { "name": "Django", "level": "Core", "keywords": ["web", "orm", "mvc", "mvt", "api", "auth", "backend", "drf"] }
+      ]
+    },
+    {
+      "id": "sg-languages",
+      "title": "Core Languages",
+      "badge": "Languages",
+      "description": "Languages used across web engineering, databases, and client-side interfaces.",
+      "skills": [
+        { "name": "JavaScript", "level": "Proficient", "keywords": ["es6", "dom", "frontend", "async", "spa", "client"] },
+        { "name": "HTML5", "level": "Proficient", "keywords": ["semantic", "accessibility", "aria", "markup", "web"] },
+        { "name": "CSS3", "level": "Proficient", "keywords": ["grid", "flexbox", "responsive", "design", "tokens", "print"] },
+        { "name": "SQL", "level": "Working", "keywords": ["database", "postgresql", "sqlite", "queries", "schema"] }
+      ]
+    },
+    {
+      "id": "sg-tooling",
+      "title": "Engineering & Tooling",
+      "badge": "Workflow",
+      "description": "Practices for reliable, collaborative, open-source software delivery.",
+      "skills": [
+        { "name": "Git & GitHub", "level": "Proficient", "keywords": ["version control", "pages", "open source", "ci", "markdown"] },
+        { "name": "RESTful Design", "level": "Working", "keywords": ["http", "json", "endpoints", "api", "integration"] },
+        { "name": "Modular Architecture", "level": "Proficient", "keywords": ["clean code", "separation of concerns", "maintainable"] },
+        { "name": "ATS & PDF Workflows", "level": "Working", "keywords": ["pdf", "parsing", "structured data", "json schema"] }
+      ]
+    },
+    {
+      "id": "sg-clinical",
+      "title": "Medical & Domain",
+      "badge": "Clinical",
+      "description": "Healthcare context guiding practical, human-centered software design.",
+      "skills": [
+        { "name": "Clinical Reasoning", "level": "Training", "keywords": ["medicine", "healthcare", "diagnostics", "patient"] },
+        { "name": "Medical Education Tools", "level": "Proficient", "keywords": ["mcq", "active recall", "learning", "quiz"] },
+        { "name": "HealthTech Translation", "level": "Core", "keywords": ["workflow", "usability", "clinical software", "bridge"] }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "sec-education",
+      "type": "entries",
+      "title": "EDUCATION",
+      "category": "education",
+      "visible": true,
+      "entries": [
+        {
+          "id": "edu-1",
+          "title": "Medical Degree Program",
+          "organization": "Faculty of Medicine",
+          "location": "",
+          "startDate": "",
+          "endDate": "Present",
+          "subtitle": "Medical Student",
+          "url": "",
+          "bullets": [
+            "Combining medical training with independent open-source software development in Python and Django.",
+            "Applying clinical reasoning to design practical healthcare and medical education web tools."
+          ],
+          "tags": ["Medicine", "Clinical Training"]
+        }
+      ]
+    },
+    {
+      "id": "sec-projects",
+      "type": "entries",
+      "title": "SELECTED PROJECTS",
+      "category": "projects",
+      "visible": true,
+      "entries": [
+        {
+          "id": "cvp-mcquiz",
+          "title": "McQuiz — Interactive Study Platform",
+          "organization": "Open Source / GitHub Pages",
+          "location": "Remote",
+          "startDate": "Active",
+          "endDate": "Present",
+          "subtitle": "Creator & Developer",
+          "url": "https://alielfatih.github.io/McQuiz/",
+          "bullets": [
+            "Built and deployed an interactive multiple-choice quiz web application for focused exam revision and active recall.",
+            "Designed a fast, mobile-friendly static frontend hosted directly on GitHub Pages."
+          ],
+          "tags": ["JavaScript", "HTML5", "CSS3"]
+        },
+        {
+          "id": "cvp-ats",
+          "title": "Portfolio & Dynamic ATS CV Studio",
+          "organization": "Open Source / GitHub Pages",
+          "location": "Remote",
+          "startDate": "2026",
+          "endDate": "Present",
+          "subtitle": "Creator & Developer",
+          "url": "https://alielfatih.github.io/cv/",
+          "bullets": [
+            "Engineered a single-source JSON portfolio and modular, profession-agnostic CV builder supporting Medical, Engineering, and Academic templates.",
+            "Implemented a zero-dependency client-side PDF 1.4 generator and round-trip parser producing selectable, strictly ATS-parseable PDFs."
+          ],
+          "tags": ["JavaScript", "JSON Schema", "PDF 1.4", "ATS"]
+        },
+        {
+          "id": "cvp-django",
+          "title": "Modular Python & Django Web Applications",
+          "organization": "Open Source Repositories",
+          "location": "GitHub",
+          "startDate": "Ongoing",
+          "endDate": "Present",
+          "subtitle": "Software Developer",
+          "url": "https://github.com/alielfatih",
+          "bullets": [
+            "Developed clean, maintainable web applications using Python and Django to solve practical real-world problems.",
+            "Applied modular architecture, relational data modeling, and clear documentation across open-source projects."
+          ],
+          "tags": ["Python", "Django", "SQL"]
+        }
+      ]
+    },
+    {
+      "id": "sec-skills",
+      "type": "skills",
+      "title": "TECHNICAL SKILLS",
+      "category": "skills",
+      "visible": true,
+      "entries": [
+        {
+          "id": "sk-1",
+          "title": "Web Frameworks",
+          "items": ["Python", "Django"]
+        },
+        {
+          "id": "sk-2",
+          "title": "Core Languages",
+          "items": ["JavaScript", "HTML5", "CSS3", "SQL"]
+        },
+        {
+          "id": "sk-3",
+          "title": "Engineering & Tools",
+          "items": ["Git", "GitHub Pages", "REST APIs", "Modular Architecture", "JSON Schema", "ATS/PDF Workflows"]
+        },
+        {
+          "id": "sk-4",
+          "title": "Domain Focus",
+          "items": ["Healthcare Technology", "Medical Education Tools", "Open-Source Software"]
+        }
+      ]
+    }
+  ]
+}

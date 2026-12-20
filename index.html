@@ -1,53 +1,379 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" dir="ltr">
   <head>
-    <meta http-equiv="content-type" content="text/html; charset=utf-8" />
-    <title>Ali Elfatih</title>
-    <link rel="stylesheet" href="./css/style.css" type="text/css" media="all" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ali Elfatih — Medical Student &amp; Software Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Ali Elfatih, a medical student and software developer bridging healthcare and technology with clean, open-source Python & Django web applications and an ATS-compatible CV Studio."
+    />
+    <meta property="og:title" content="Ali Elfatih — Medical Student &amp; Software Developer" />
+    <meta property="og:description" content="Bridging healthcare and technology with clean, modular open-source web applications and a dynamic ATS CV Studio." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("ae_theme_pref");
+          if (t !== "light" && t !== "dark") {
+            t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          document.documentElement.setAttribute("data-theme", t);
+          var l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("ae_lang_pref") || "en";
+          if (l !== "ar" && l !== "en") l = "en";
+          document.documentElement.lang = l;
+          document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="./css/tokens.css?v=5" />
+    <link rel="stylesheet" href="./css/base.css?v=5" />
+    <link rel="stylesheet" href="./css/portfolio.css?v=5" />
   </head>
   <body>
-    <div id="header">
-      <div class="headerItem">
-        About Me
+    <a class="skip-link" href="#main" data-i18n="skip.content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <path d="M11 52.5L31.5 32" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" />
+              <path d="M29.2 29.7L50.5 8.5C53.8 14.8 52.2 23.8 45.2 30.8C41.4 34.6 36.8 36.3 32.3 35.4Z" fill="currentColor" fill-opacity="0.32" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+              <path d="M32 50H37.2L39.8 44.5L43.2 54.5L46 48.2L47.8 50H54" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-meta">
+            <span id="brand-name" data-i18n="brand.name">Ali Elfatih</span>
+            <span class="brand-sub" data-i18n="brand.sub">Med × Software</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" data-site-nav aria-label="Primary">
+          <a class="nav-link is-active" href="#projects" data-i18n="nav.projects">Projects</a>
+          <a class="nav-link" href="#skills" data-i18n="nav.skills">Skills &amp; Tools</a>
+          <a class="nav-link" href="./cv/" data-i18n="nav.cvViewer">CV Viewer</a>
+          <a class="nav-link" href="./cv-editor/" data-i18n="nav.cvBuilder">CV Builder</a>
+          <a class="nav-link" href="./cv-parser/" data-i18n="nav.cvParser">CV Parser</a>
+          <a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="lang-btn" data-lang-toggle aria-label="Switch language to Arabic">عربي</button>
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle color theme">
+            <span data-theme-icon></span>
+          </button>
+          <a class="btn btn-primary btn-sm btn-cv-cta" href="./cv/">
+            <span data-i18n="nav.viewAtsCv">View ATS CV</span>
+          </a>
+          <button
+            type="button"
+            class="icon-btn menu-toggle"
+            data-menu-toggle
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+          </button>
+        </div>
       </div>
-            
-      <div class="headerItem">
-        My Work
+    </header>
+
+    <main id="main">
+      <!-- 1. Hero Section -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="status-pill" id="availability-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span id="availability-label" data-i18n="hero.availability">Open to HealthTech &amp; open-source collaborations</span>
+            </span>
+
+            <h1 class="hero-title" id="hero-title" data-i18n-html="hero.titleHtml">
+              Bridging <span class="accent-grad">Medicine</span> &amp; Software Engineering
+            </h1>
+
+            <p class="hero-summary" id="hero-summary" data-i18n="hero.summary">
+              I'm Ali Elfatih, a medical student and software developer bridging healthcare and technology. I build clean, open-source web applications using Python and Django designed to solve real-world problems with reliable, modular code.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="./cv/">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+                <span data-i18n="hero.ctaViewCv">View ATS CV</span>
+              </a>
+              <a class="btn btn-secondary btn-lg" href="./cv-editor/">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                <span data-i18n="hero.ctaBuildCv">Build Your Own CV</span>
+              </a>
+              <a class="btn btn-ghost btn-lg" href="#projects" data-i18n="hero.ctaProjects">Explore Projects ↓</a>
+            </div>
+
+            <div class="hero-quick-links" id="hero-quick-links"></div>
+          </div>
+
+          <aside class="telemetry-card" aria-label="Profile overview card">
+            <div class="telemetry-head">
+              <div class="telemetry-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span data-i18n="hero.profileCardHead">CLINICAL &amp; ENGINEERING PROFILE</span>
+            </div>
+            <div class="telemetry-body">
+              <div class="ecg-strip" aria-hidden="true">
+                <svg class="ecg-svg" viewBox="0 0 360 44" fill="none">
+                  <path
+                    class="ecg-path"
+                    d="M0 24 H64 L78 24 L86 10 L96 36 L106 6 L116 32 L124 24 H182 L194 24 L202 14 L212 33 L222 10 L232 29 L240 24 H300 L312 18 L322 24 H360"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="metrics-grid" id="hero-highlights"></div>
+              <div class="telemetry-foot">
+                <span id="telemetry-updated">UPDATED: DEC 2026</span>
+                <a href="./cv-parser/" data-i18n="hero.importPdf">Import PDF →</a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 2. Core Content: Projects & Case Studies -->
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow" data-i18n="projects.eyebrow">Core Work</span>
+              <h2 id="projects-heading" data-i18n="projects.title">Projects &amp; Case Studies</h2>
+              <p class="section-lead" data-i18n="projects.lead">
+                Practical open-source web applications and developer tools shaped by clinical problem-solving and clean modular code.
+              </p>
+            </div>
+            <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects by category"></div>
+          </div>
+
+          <div class="projects-grid" id="projects-grid">
+            <div class="empty-state" data-i18n="projects.loading">Loading projects…</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Skills & Interactive Utility -->
+      <section class="section section-alt" id="skills" aria-labelledby="skills-heading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow" data-i18n="skills.eyebrow">Technical Profile</span>
+              <h2 id="skills-heading" data-i18n="skills.title">Skills &amp; Interactive Utility</h2>
+              <p class="section-lead" data-i18n="skills.lead">
+                Python and Django lead the web framework stack alongside core web languages. Use the live search filter or test keyword alignment against any role description.
+              </p>
+            </div>
+          </div>
+
+          <div class="skills-layout">
+            <div>
+              <div class="widget-toolbar">
+                <div class="search-box">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                  <label class="sr-only" for="skill-search">Search skills, frameworks, or keywords</label>
+                  <input
+                    id="skill-search"
+                    class="input"
+                    type="search"
+                    data-i18n-placeholder="skills.searchPlaceholder"
+                    placeholder="Filter skills (e.g. django, sql, api, clinical)…"
+                    autocomplete="off"
+                  />
+                  <span class="kbd-hint" aria-hidden="true">/</span>
+                </div>
+                <button type="button" class="btn btn-sm btn-secondary" id="skill-clear-btn" data-i18n="skills.clear" hidden>Clear</button>
+                <span class="match-count tabular" id="skill-match-count"></span>
+              </div>
+
+              <div class="skill-groups-grid" id="skill-groups-grid"></div>
+            </div>
+
+            <!-- Live Utility: ATS Keyword Quick-Matcher -->
+            <aside class="ats-widget" aria-label="Interactive ATS keyword matcher">
+              <div class="ats-widget-head">
+                <div>
+                  <span class="eyebrow" data-i18n="ats.eyebrow">Live Utility</span>
+                  <h3 style="margin-top:0.25rem;font-size:1.08rem;" data-i18n="ats.title">Role Keyword Quick-Match</h3>
+                  <p style="font-size:0.82rem;color:var(--text-muted);margin-top:0.2rem;" data-i18n="ats.desc">
+                    Compare a target job or clinical posting against the live profile &amp; CV data.
+                  </p>
+                </div>
+                <div class="ats-score-ring">
+                  <span class="ats-score-num tabular" id="ats-match-score">--</span>
+                  <span class="ats-score-lbl" data-i18n="ats.match">Match</span>
+                </div>
+              </div>
+
+              <div class="preset-chips" role="group" aria-label="Sample role descriptions">
+                <button type="button" class="filter-pill btn-sm" data-jd-preset="healthtech" data-i18n="ats.presetHealthtech">HealthTech Django</button>
+                <button type="button" class="filter-pill btn-sm" data-jd-preset="clinical" data-i18n="ats.presetClinical">Clinical / Medical</button>
+                <button type="button" class="filter-pill btn-sm" data-jd-preset="frontend" data-i18n="ats.presetFrontend">Web &amp; Frontend</button>
+              </div>
+
+              <div class="field">
+                <label for="jd-input" data-i18n="ats.jdLabel">Paste role keywords or description</label>
+                <textarea
+                  id="jd-input"
+                  class="textarea"
+                  rows="3"
+                  data-i18n-placeholder="ats.jdPlaceholder"
+                  placeholder="e.g. Looking for a Python, Django, SQL, REST API developer interested in healthcare workflows and Git…"
+                ></textarea>
+              </div>
+
+              <div class="ats-bar" aria-hidden="true">
+                <div class="ats-bar-fill" id="ats-bar-fill"></div>
+              </div>
+
+              <div class="ats-results" id="ats-results">
+                <p style="font-size:0.82rem;color:var(--text-muted);" data-i18n="ats.emptyHint">
+                  Pick a preset above or type requirements to see instant keyword coverage.
+                </p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- Dynamic ATS CV Studio Routing Strip -->
+      <section class="section" aria-labelledby="studio-heading">
+        <div class="container">
+          <div class="studio-cta">
+            <div>
+              <span class="eyebrow" data-i18n="studio.eyebrow">Dynamic ATS CV Studio</span>
+              <h2 id="studio-heading" style="font-size:clamp(1.5rem,2.6vw,2rem);margin:0.4rem 0 0.6rem;" data-i18n="studio.title">
+                One JSON store. Every profession. True ATS PDFs.
+              </h2>
+              <p style="color:var(--text-secondary);font-size:0.96rem;line-height:1.62;margin-bottom:1.1rem;" data-i18n="studio.desc">
+                Built for both medical and software careers. View Ali's CV, start a fresh ATS CV of your own with Medical/Engineering/Academic presets, export clean selectable PDFs, and re-import them anytime with zero backend.
+              </p>
+              <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
+                <a class="btn btn-primary" href="./cv/" data-i18n="studio.openViewer">Open CV Viewer</a>
+                <a class="btn btn-secondary" href="./cv-editor/" data-i18n="studio.createOwn">Create Your Own CV</a>
+              </div>
+            </div>
+
+            <div class="studio-routes">
+              <a class="route-card" href="/mycv/" target="_blank" rel="noopener noreferrer">
+                <div>
+                  <div class="route-path">/mycv/</div>
+                  <div class="route-desc" data-i18n="studio.routeMyCv">Pure standalone ATS CV — zero extra page content</div>
+                </div>
+                <span aria-hidden="true">↗</span>
+              </a>
+              <a class="route-card" href="./cv/">
+                <div>
+                  <div class="route-path">/cv/</div>
+                  <div class="route-desc" data-i18n="studio.routeCv">Clean ATS CV viewer, print view &amp; PDF export</div>
+                </div>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="route-card" href="./cv-editor/">
+                <div>
+                  <div class="route-path">/cv-editor/</div>
+                  <div class="route-desc" data-i18n="studio.routeEditor">Start a fresh CV with presets, drag-reorder &amp; live score</div>
+                </div>
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="route-card" href="./cv-parser/">
+                <div>
+                  <div class="route-path">/cv-parser/</div>
+                  <div class="route-desc" data-i18n="studio.routeParser">Lossless PDF round-trip import &amp; raw text parser</div>
+                </div>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 4. Footer: Contact, Socials & Availability -->
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div style="display:flex;align-items:center;gap:0.65rem;margin-bottom:0.85rem;">
+              <span class="brand-mark" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none">
+                  <path d="M11 52.5L31.5 32" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" />
+                  <path d="M29.2 29.7L50.5 8.5C53.8 14.8 52.2 23.8 45.2 30.8C41.4 34.6 36.8 36.3 32.3 35.4Z" fill="currentColor" fill-opacity="0.32" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+                  <path d="M32 50H37.2L39.8 44.5L43.2 54.5L46 48.2L47.8 50H54" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div>
+                <div style="font-family:var(--font-display);font-weight:700;" id="footer-name">Ali Elfatih</div>
+                <div style="font-size:0.8rem;color:var(--text-muted);" id="footer-headline">Medical Student &amp; Software Developer</div>
+              </div>
+            </div>
+            <p style="font-size:0.9rem;color:var(--text-secondary);max-width:42ch;margin-bottom:1rem;" id="footer-availability-details" data-i18n="footer.availabilityDetails">
+              Available for Python/Django engineering, clinical tool prototyping, and medical education software.
+            </p>
+            <span class="status-pill">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span id="footer-availability-label" data-i18n="hero.availability">Open to HealthTech &amp; open-source collaborations</span>
+            </span>
+          </div>
+
+          <div>
+            <div class="footer-heading" data-i18n="footer.contactHeading">Contact &amp; Profiles</div>
+            <ul class="footer-links" id="footer-contact-links"></ul>
+          </div>
+
+          <div>
+            <div class="footer-heading" data-i18n="footer.navHeading">Navigation</div>
+            <ul class="footer-links">
+              <li><a href="#projects" data-i18n="footer.navProjects">Projects &amp; Case Studies</a></li>
+              <li><a href="#skills" data-i18n="footer.navSkills">Skills &amp; Interactive Utility</a></li>
+              <li><a href="./cv/" data-i18n="footer.navCv">ATS CV Viewer (/cv/)</a></li>
+              <li><a href="./cv-editor/" data-i18n="footer.navEditor">CV Builder (/cv-editor/)</a></li>
+              <li><a href="./cv-parser/" data-i18n="footer.navParser">PDF / Text Parser (/cv-parser/)</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© <span id="footer-year">2026</span> <span id="footer-copy-name">Ali Elfatih</span> — <span data-i18n="footer.builtFor">Built cleanly for GitHub Pages.</span></span>
+          <span class="mono" style="font-size:0.76rem;">Dynamic ATS CV Studio · <a href="./cv/">/cv/</a></span>
+        </div>
       </div>
-                
-      <div class="headerItem">
-        My Skills
+    </footer>
+
+    <!-- Case Study Modal -->
+    <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <div style="display:flex;gap:0.45rem;margin-bottom:0.4rem;" id="modal-badges"></div>
+            <h3 id="modal-title" style="font-size:1.35rem;">Project Title</h3>
+          </div>
+          <button type="button" class="icon-btn" id="modal-close" aria-label="Close case study">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="modal-body"></div>
       </div>
-                
-      <div class="headerItem">
-        Contact Me
-      </div>
-                
-      <div class="headerItem">
-        Social Account
-      </div>
-                
-        <!--<div class="headerItem"></div>-->
     </div>
-        
-    <div id="heading">
-        
-      <p>
-        Hi I'm <strong>Ali E.A Ahmed </strong>
-      </p>
-      <p>I'm a Web Developer</p>
-    </div>
-        
-    <div id="content">
-            
-    </div>
-        
-    <div id="footer">
-            
-    </div>
-    <div class="beta">
-      Page under Development
-    </div>
-    <script src="./js/script.js" type="text/javascript" charset="utf-8"></script>
-  </body> 
+
+    <script type="module" src="./js/portfolio.js?v=5"></script>
+  </body>
 </html>

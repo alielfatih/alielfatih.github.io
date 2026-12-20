@@ -1,0 +1,129 @@
+/* ==========================================================================
+   Design Tokens — Clinical Precision × Modern Software Engineering
+   Light ("Surgical Porcelain") default + Dark ("Diagnostic Slate") theme
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Typography */
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-cv-sans: "Inter", Arial, Helvetica, sans-serif;
+  --font-cv-serif: Georgia, "Times New Roman", serif;
+
+  /* Palette — Light Mode */
+  --bg: #f6f9fb;
+  --bg-subtle: #edf3f7;
+  --surface: #ffffff;
+  --surface-elevated: #ffffff;
+  --surface-muted: #f1f5f9;
+  --surface-glass: rgba(246, 249, 251, 0.84);
+
+  --text: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-inverse: #ffffff;
+
+  --border: #dde6ee;
+  --border-strong: #c2d0dc;
+
+  /* Medical Surgical Teal (primary) */
+  --accent: #0f766e;
+  --accent-hover: #115e59;
+  --accent-soft: #e6f7f5;
+  --accent-border: #99e2da;
+  --accent-text: #0d5c56;
+
+  /* Engineering Diagnostic Blue (secondary) */
+  --dev: #1d4ed8;
+  --dev-soft: #eff6ff;
+  --dev-border: #bfdbfe;
+  --dev-text: #1e40af;
+
+  /* Semantic Status */
+  --success: #15803d;
+  --success-soft: #f0fdf4;
+  --success-border: #bbf7d0;
+  --warning: #b45309;
+  --warning-soft: #fffbeb;
+  --warning-border: #fde68a;
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
+  --danger-border: #fecaca;
+
+  /* Subtle background grid dot */
+  --grid-dot: rgba(15, 118, 110, 0.08);
+  --hero-glow-a: rgba(15, 118, 110, 0.09);
+  --hero-glow-b: rgba(29, 78, 216, 0.07);
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 10px 28px rgba(15, 23, 42, 0.07), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 22px 50px rgba(15, 23, 42, 0.12), 0 4px 12px rgba(15, 23, 42, 0.05);
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --container: 1180px;
+  --header-h: 68px;
+
+  /* Transitions */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #08111b;
+  --bg-subtle: #0d1826;
+  --surface: #101d2d;
+  --surface-elevated: #142438;
+  --surface-muted: #16263a;
+  --surface-glass: rgba(8, 17, 27, 0.84);
+
+  --text: #e6edf5;
+  --text-secondary: #b9c7d8;
+  --text-muted: #8496ad;
+  --text-inverse: #06211e;
+
+  --border: #1e3148;
+  --border-strong: #2c4563;
+
+  --accent: #2dd4bf;
+  --accent-hover: #5eead4;
+  --accent-soft: rgba(45, 212, 191, 0.12);
+  --accent-border: rgba(45, 212, 191, 0.32);
+  --accent-text: #5eead4;
+
+  --dev: #60a5fa;
+  --dev-soft: rgba(96, 165, 250, 0.12);
+  --dev-border: rgba(96, 165, 250, 0.32);
+  --dev-text: #93c5fd;
+
+  --success: #4ade80;
+  --success-soft: rgba(74, 222, 128, 0.12);
+  --success-border: rgba(74, 222, 128, 0.3);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.12);
+  --warning-border: rgba(251, 191, 36, 0.3);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.12);
+  --danger-border: rgba(248, 113, 113, 0.3);
+
+  --grid-dot: rgba(45, 212, 191, 0.08);
+  --hero-glow-a: rgba(45, 212, 191, 0.12);
+  --hero-glow-b: rgba(96, 165, 250, 0.1);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.32);
+  --shadow-md: 0 14px 34px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
