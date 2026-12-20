@@ -69,5 +69,4 @@ This repository uses `.nojekyll` and serves straight from the root directory wit
 
 1. Push your changes to the `main` branch.
 2. In GitHub → **Settings → Pages**, set **Source** to **Deploy from a branch** → `main` / `/ (root)`.
-3. Your site will be live at `https://alielfatih.github.io/`, `/cv/`, `/cv-editor/`, and `/cv-parser/`.
-4. `.well-known/assestlinks.json`, `_config.yml`, and the `/McQuiz/` redirect in `404.html` are preserved.
+3. Your site will be live at `https://yourusername.github.io/`, `/cv/`, `/cv-editor/`, and `/cv-parser/`.
