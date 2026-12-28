@@ -6,10 +6,10 @@
     <title>Ali Elfatih — Medical Student &amp; Software Developer</title>
     <meta
       name="description"
-      content="Portfolio of Ali Elfatih, a medical student and software developer bridging healthcare and technology with clean, open-source Python & Django web applications and an ATS-compatible CV Studio."
+      content="Portfolio of Ali Elfatih Ali Ahmed, a third-year medical student and software developer bridging healthcare and technology with clean, open-source Python & Django web applications."
     />
     <meta property="og:title" content="Ali Elfatih — Medical Student &amp; Software Developer" />
-    <meta property="og:description" content="Bridging healthcare and technology with clean, modular open-source web applications and a dynamic ATS CV Studio." />
+    <meta property="og:description" content="Bridging healthcare and technology with clean, modular open-source web applications." />
     <meta property="og:type" content="website" />
     <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -59,9 +59,7 @@
         <nav class="site-nav" data-site-nav aria-label="Primary">
           <a class="nav-link is-active" href="#projects" data-i18n="nav.projects">Projects</a>
           <a class="nav-link" href="#skills" data-i18n="nav.skills">Skills &amp; Tools</a>
-          <a class="nav-link" href="./cv/" data-i18n="nav.cvViewer">CV Viewer</a>
-          <a class="nav-link" href="./cv-editor/" data-i18n="nav.cvBuilder">CV Builder</a>
-          <a class="nav-link" href="./cv-parser/" data-i18n="nav.cvParser">CV Parser</a>
+          <a class="nav-link" href="./mycv/" target="_blank" rel="noopener noreferrer" data-i18n="nav.myCv">My CV</a>
           <a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a>
         </nav>
 
@@ -70,8 +68,8 @@
           <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle color theme">
             <span data-theme-icon></span>
           </button>
-          <a class="btn btn-primary btn-sm btn-cv-cta" href="./cv/">
-            <span data-i18n="nav.viewAtsCv">View ATS CV</span>
+          <a class="btn btn-primary btn-sm btn-cv-cta" href="./mycv/" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="nav.myCv">My CV</span>
           </a>
           <button
             type="button"
@@ -107,13 +105,12 @@
             </p>
 
             <div class="hero-actions">
-              <a class="btn btn-primary btn-lg" href="./cv/">
+              <a class="btn btn-primary btn-lg" href="./mycv/" target="_blank" rel="noopener noreferrer">
                 <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
-                <span data-i18n="hero.ctaViewCv">View ATS CV</span>
+                <span data-i18n="nav.myCv">My CV</span>
               </a>
-              <a class="btn btn-secondary btn-lg" href="./cv-editor/">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-                <span data-i18n="hero.ctaBuildCv">Build Your Own CV</span>
+              <a class="btn btn-secondary btn-lg" href="./projects/">
+                <span data-i18n="nav.allProjects">All Projects</span>
               </a>
               <a class="btn btn-ghost btn-lg" href="#projects" data-i18n="hero.ctaProjects">Explore Projects ↓</a>
             </div>
@@ -144,22 +141,22 @@
               <div class="metrics-grid" id="hero-highlights"></div>
               <div class="telemetry-foot">
                 <span id="telemetry-updated">UPDATED: DEC 2026</span>
-                <a href="./cv-parser/" data-i18n="hero.importPdf">Import PDF →</a>
+                <a href="./mycv/" target="_blank" rel="noopener noreferrer" data-i18n="nav.myCv">My CV →</a>
               </div>
             </div>
           </aside>
         </div>
       </section>
 
-      <!-- 2. Core Content: Projects & Case Studies -->
+      <!-- 2. Core Content: Selected Projects -->
       <section class="section" id="projects" aria-labelledby="projects-heading">
         <div class="container">
           <div class="section-head">
             <div>
-              <span class="eyebrow" data-i18n="projects.eyebrow">Core Work</span>
-              <h2 id="projects-heading" data-i18n="projects.title">Projects &amp; Case Studies</h2>
+              <span class="eyebrow" data-i18n="projects.eyebrow">Selected Work</span>
+              <h2 id="projects-heading" data-i18n="projects.title">Selected Projects</h2>
               <p class="section-lead" data-i18n="projects.lead">
-                Practical open-source web applications and developer tools shaped by clinical problem-solving and clean modular code.
+                Highlighted open-source web applications and developer tools shaped by clinical problem-solving and clean modular code.
               </p>
             </div>
             <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects by category"></div>
@@ -167,6 +164,10 @@
 
           <div class="projects-grid" id="projects-grid">
             <div class="empty-state" data-i18n="projects.loading">Loading projects…</div>
+          </div>
+
+          <div style="display:flex;justify-content:center;margin-top:2rem;">
+            <a class="btn btn-primary btn-lg" href="./projects/" data-i18n="projects.viewAll">View All Projects →</a>
           </div>
         </div>
       </section>
@@ -254,57 +255,6 @@
         </div>
       </section>
 
-      <!-- Dynamic ATS CV Studio Routing Strip -->
-      <section class="section" aria-labelledby="studio-heading">
-        <div class="container">
-          <div class="studio-cta">
-            <div>
-              <span class="eyebrow" data-i18n="studio.eyebrow">Dynamic ATS CV Studio</span>
-              <h2 id="studio-heading" style="font-size:clamp(1.5rem,2.6vw,2rem);margin:0.4rem 0 0.6rem;" data-i18n="studio.title">
-                One JSON store. Every profession. True ATS PDFs.
-              </h2>
-              <p style="color:var(--text-secondary);font-size:0.96rem;line-height:1.62;margin-bottom:1.1rem;" data-i18n="studio.desc">
-                Built for both medical and software careers. View Ali's CV, start a fresh ATS CV of your own with Medical/Engineering/Academic presets, export clean selectable PDFs, and re-import them anytime with zero backend.
-              </p>
-              <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
-                <a class="btn btn-primary" href="./cv/" data-i18n="studio.openViewer">Open CV Viewer</a>
-                <a class="btn btn-secondary" href="./cv-editor/" data-i18n="studio.createOwn">Create Your Own CV</a>
-              </div>
-            </div>
-
-            <div class="studio-routes">
-              <a class="route-card" href="/mycv/" target="_blank" rel="noopener noreferrer">
-                <div>
-                  <div class="route-path">/mycv/</div>
-                  <div class="route-desc" data-i18n="studio.routeMyCv">Pure standalone ATS CV — zero extra page content</div>
-                </div>
-                <span aria-hidden="true">↗</span>
-              </a>
-              <a class="route-card" href="./cv/">
-                <div>
-                  <div class="route-path">/cv/</div>
-                  <div class="route-desc" data-i18n="studio.routeCv">Clean ATS CV viewer, print view &amp; PDF export</div>
-                </div>
-                <span aria-hidden="true">→</span>
-              </a>
-              <a class="route-card" href="./cv-editor/">
-                <div>
-                  <div class="route-path">/cv-editor/</div>
-                  <div class="route-desc" data-i18n="studio.routeEditor">Start a fresh CV with presets, drag-reorder &amp; live score</div>
-                </div>
-                <span aria-hidden="true">→</span>
-              </a>
-              <a class="route-card" href="./cv-parser/">
-                <div>
-                  <div class="route-path">/cv-parser/</div>
-                  <div class="route-desc" data-i18n="studio.routeParser">Lossless PDF round-trip import &amp; raw text parser</div>
-                </div>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
     </main>
 
     <!-- 4. Footer: Contact, Socials & Availability -->
@@ -342,18 +292,17 @@
           <div>
             <div class="footer-heading" data-i18n="footer.navHeading">Navigation</div>
             <ul class="footer-links">
-              <li><a href="#projects" data-i18n="footer.navProjects">Projects &amp; Case Studies</a></li>
+              <li><a href="#projects" data-i18n="footer.navProjects">Selected Projects</a></li>
+              <li><a href="./projects/" data-i18n="footer.navAllProjects">All Projects (/projects/)</a></li>
               <li><a href="#skills" data-i18n="footer.navSkills">Skills &amp; Interactive Utility</a></li>
-              <li><a href="./cv/" data-i18n="footer.navCv">ATS CV Viewer (/cv/)</a></li>
-              <li><a href="./cv-editor/" data-i18n="footer.navEditor">CV Builder (/cv-editor/)</a></li>
-              <li><a href="./cv-parser/" data-i18n="footer.navParser">PDF / Text Parser (/cv-parser/)</a></li>
+              <li><a href="./mycv/" target="_blank" rel="noopener noreferrer" data-i18n="footer.navMyCv">My CV (/mycv/)</a></li>
             </ul>
           </div>
         </div>
 
         <div class="footer-bottom">
           <span>© <span id="footer-year">2026</span> <span id="footer-copy-name">Ali Elfatih</span> — <span data-i18n="footer.builtFor">Built cleanly for GitHub Pages.</span></span>
-          <span class="mono" style="font-size:0.76rem;">Dynamic ATS CV Studio · <a href="./cv/">/cv/</a></span>
+          <span class="mono" style="font-size:0.76rem;"><a href="./projects/">/projects/</a> · <a href="./mycv/" target="_blank" rel="noopener noreferrer">/mycv/</a></span>
         </div>
       </div>
     </footer>

@@ -159,6 +159,7 @@
 }
 
 .cv-paper {
+  --cv-accent: #0f766e;
   width: 100%;
   max-width: 816px;
   min-height: 980px;
@@ -172,12 +173,21 @@
   border-radius: 4px;
 }
 
+.cv-paper.cv-accent-navy { --cv-accent: #1e3a8a; }
+.cv-paper.cv-accent-charcoal { --cv-accent: #1f2937; }
+.cv-paper.cv-accent-burgundy { --cv-accent: #7f1d1d; }
+.cv-paper.cv-accent-teal { --cv-accent: #0f766e; }
+.cv-paper.cv-density-compact { padding: 28px 34px; font-size: 12.1px; line-height: 1.38; }
+.cv-paper.cv-density-spacious { padding: 52px 54px; font-size: 13.8px; line-height: 1.56; }
+.cv-paper.cv-align-center .cv-doc-header { text-align: center; }
+.cv-paper.cv-align-center .cv-doc-contact { justify-content: center; }
+
 .cv-paper.cv-font-serif {
   font-family: var(--font-cv-serif);
 }
 
 .cv-paper a {
-  color: #0f766e;
+  color: var(--cv-accent);
   text-decoration: none;
 }
 
@@ -186,7 +196,7 @@
 }
 
 .cv-doc-header {
-  border-bottom: 2px solid #0f766e;
+  border-bottom: 2px solid var(--cv-accent);
   padding-bottom: 12px;
   margin-bottom: 16px;
 }
@@ -203,7 +213,7 @@
 .cv-doc-headline {
   font-size: 13.5px;
   font-weight: 600;
-  color: #0f766e;
+  color: var(--cv-accent);
   margin-top: 3px;
 }
 

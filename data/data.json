@@ -1,27 +1,32 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "meta": {
     "presetId": "medical-software",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-28",
     "paperSize": "a4",
-    "cvFont": "sans"
+    "cvFont": "sans",
+    "accentColor": "teal",
+    "density": "standard",
+    "headerAlign": "left",
+    "contactSep": "•",
+    "showPageNumbers": false
   },
   "profile": {
-    "fullName": "Ali Elfatih",
+    "fullName": "Ali Elfatih Ali Ahmed",
     "shortName": "AE",
-    "headline": "Medical Student & Software Developer",
+    "headline": "Third-Year Medical Student & Software Developer",
     "tagline": "Bridging clinical insight with reliable, modular software engineering.",
-    "summary": "I'm Ali Elfatih, a medical student and software developer bridging healthcare and technology. I build clean, open-source web applications using Python and Django designed to solve real-world problems with reliable, modular code.",
-    "cvSummary": "Medical student and software developer bridging healthcare and technology. Experienced in building clean, open-source web applications with Python and Django, focused on reliable architecture, modular code, and practical clinical and educational tools.",
-    "location": "Remote / Worldwide",
+    "summary": "A third-year medical student with technical expertise in web development and adaptive learning tools. Experienced in leadership, volunteering, and building open-source projects bridging medicine and technology.",
+    "cvSummary": "A third-year medical student with technical expertise in web development and adaptive learning tools. Experienced in leadership, volunteering, and building open-source projects with Python and Django bridging medicine and technology.",
+    "location": "Umm Ruwaba",
     "availability": {
       "status": "available",
       "label": "Open to HealthTech & open-source collaborations",
       "details": "Available for Python/Django engineering, clinical tool prototyping, and medical education software."
     },
     "contact": {
-      "email": "alixannu01@gmail.com",
-      "phone": "",
+      "email": "alielfatih@hotmail.com",
+      "phone": "+249122578771",
       "website": "https://alielfatih.github.io",
       "github": "https://github.com/alielfatih",
       "linkedin": "https://linkedin.com/in/alielfatih",
@@ -32,14 +37,14 @@
       {
         "code": "DISC-01",
         "label": "Dual Focus",
-        "value": "Medicine + Dev",
-        "detail": "Clinical training & full-stack engineering"
+        "value": "MBBS + Dev",
+        "detail": "Third-year medical student & software builder"
       },
       {
         "code": "CORE-02",
         "label": "Primary Stack",
         "value": "Python / Django",
-        "detail": "Modular web apps & clean APIs"
+        "detail": "Modular web apps, Flask, SQL & APIs"
       },
       {
         "code": "DIST-03",
@@ -49,9 +54,9 @@
       },
       {
         "code": "DOC-04",
-        "label": "CV System",
-        "value": "ATS-Ready PDF",
-        "detail": "Structured JSON with round-trip editing"
+        "label": "Leadership",
+        "value": "Community & Med",
+        "detail": "Academic secretary & public health volunteer"
       }
     ]
   },
@@ -77,22 +82,60 @@
     },
     {
       "id": "proj-ats-cv",
-      "title": "Portfolio & ATS CV Studio",
+      "title": "ATS CV Builder & Studio",
       "category": "Tools",
       "status": "Live",
       "year": "2026",
-      "summary": "A centralized JSON-driven portfolio paired with a profession-agnostic ATS CV viewer, modular builder, and client-side PDF generator and round-trip parser.",
-      "problem": "Developers and medical trainees often maintain separate portfolio pages and CV documents, while canvas-exported PDFs break Applicant Tracking Systems (ATS) and cannot be re-edited later.",
-      "approach": "Architected a unified JSON schema powering the portfolio (/), clean CV viewer (/cv/), modular builder (/cv-editor/), and PDF parser (/cv-parser/) with a pure client-side PDF 1.4 text writer and embedded JSON metadata for lossless re-import.",
+      "summary": "A standalone, profession-agnostic ATS CV viewer, modular builder, and client-side PDF generator and round-trip parser built with zero backend.",
+      "problem": "Developers and medical trainees often maintain separate CV documents, while canvas-exported PDFs break Applicant Tracking Systems (ATS) and cannot be re-edited later.",
+      "approach": "Separated into a self-contained web app (/cv-builder/) with multiple local drafts, ATS-safe layout controls, a pure client-side PDF 1.4 text writer, and lossless embedded JSON re-import.",
       "outcomes": [
-        "Zero backend required — runs completely in the browser on GitHub Pages",
+        "Zero backend required — runs completely in the browser",
         "Generates selectable, linear-order, ATS-parseable PDFs with standard fonts",
         "Supports Medical, Software Engineering, Academic, and Custom CV presets"
       ],
       "tags": ["JavaScript", "PDF 1.4", "JSON Schema", "ATS", "CSS", "HTML"],
-      "liveUrl": "/cv/",
-      "repoUrl": "https://github.com/alielfatih/alielfatih.github.io",
+      "liveUrl": "./cv-builder/",
+      "repoUrl": "https://github.com/alielfatih/alielfatih.github.io/tree/main/cv-builder",
       "featured": true
+    },
+    {
+      "id": "proj-quizzer-pro",
+      "title": "Quizzer Pro",
+      "category": "HealthTech",
+      "status": "Live",
+      "year": "Dec 2025",
+      "summary": "An application for adaptive learning and quiz management built to organize study material and optimize knowledge retention.",
+      "problem": "Static quiz sheets treat every topic equally, slowing down preparation for high-density exams.",
+      "approach": "Structured quiz sets and adaptive workflows to help learners focus on weak areas, track mastery, and manage custom question collections.",
+      "outcomes": [
+        "Adaptive learning workflow tailored for exam prep",
+        "Streamlined quiz creation and management",
+        "Built for rapid, focused revision sessions"
+      ],
+      "tags": ["Python", "Adaptive Learning", "Quiz Management", "EdTech"],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/alielfatih",
+      "featured": true
+    },
+    {
+      "id": "proj-rateil-cli",
+      "title": "Rateil CLI App",
+      "category": "Tools",
+      "status": "Live",
+      "year": "May 2024",
+      "summary": "Command-line application for broadcasting Qur'an recitations directly to YouTube and Facebook.",
+      "problem": "Setting up continuous, reliable Qur'an recitation livestreams across multiple platforms typically requires manual GUI streaming configurations.",
+      "approach": "Developed a Python CLI automation tool that simplifies stream management and broadcasts recitations to YouTube and Facebook.",
+      "outcomes": [
+        "Automates multi-platform streaming to YouTube and Facebook",
+        "Lightweight CLI workflow suitable for low-resource setups",
+        "Clean, scriptable command-line architecture"
+      ],
+      "tags": ["Python", "CLI", "Automation", "Streaming"],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/alielfatih",
+      "featured": false
     },
     {
       "id": "proj-django-core",
@@ -111,7 +154,27 @@
       "tags": ["Python", "Django", "SQL", "REST API", "HTML", "CSS"],
       "liveUrl": "",
       "repoUrl": "https://github.com/alielfatih",
-      "featured": true
+      "featured": false
+    }
+  ],
+  "frontendDesigns": [
+    {
+      "id": "fe-responsive-gallery",
+      "title": "Responsive Web Design Showcase",
+      "summary": "Template entry for a GitHub-hosted front-end UI project. Replace liveUrl and repoUrl with your hosted GitHub Pages demo to preview it live right here.",
+      "tags": ["HTML5", "CSS3", "Flexbox", "CSS Grid", "Responsive"],
+      "liveUrl": "https://alielfatih.github.io/McQuiz/",
+      "repoUrl": "https://github.com/alielfatih/McQuiz",
+      "year": "2026"
+    },
+    {
+      "id": "fe-cv-builder-ui",
+      "title": "ATS CV Builder Interface",
+      "summary": "Clean dual-pane UI design featuring accessible form controls, live printable document preview, light/dark themes, and full EN/AR RTL layout switching.",
+      "tags": ["UI Design", "Design Tokens", "RTL", "Dark Mode", "CSS"],
+      "liveUrl": "../cv-builder/",
+      "repoUrl": "https://github.com/alielfatih/alielfatih.github.io/tree/main/cv-builder",
+      "year": "2026"
     }
   ],
   "skillGroups": [
@@ -121,8 +184,9 @@
       "badge": "Primary",
       "description": "Core backend and web application development stack.",
       "skills": [
-        { "name": "Python", "level": "Core", "keywords": ["scripting", "backend", "automation", "data", "django"] },
-        { "name": "Django", "level": "Core", "keywords": ["web", "orm", "mvc", "mvt", "api", "auth", "backend", "drf"] }
+        { "name": "Python", "level": "Core", "keywords": ["scripting", "backend", "automation", "cli", "data", "django"] },
+        { "name": "Django", "level": "Core", "keywords": ["web", "orm", "mvc", "mvt", "api", "auth", "backend", "drf"] },
+        { "name": "Flask", "level": "Working", "keywords": ["python", "microframework", "api", "web"] }
       ]
     },
     {
@@ -144,24 +208,66 @@
       "description": "Practices for reliable, collaborative, open-source software delivery.",
       "skills": [
         { "name": "Git & GitHub", "level": "Proficient", "keywords": ["version control", "pages", "open source", "ci", "markdown"] },
+        { "name": "CLI & Automation", "level": "Proficient", "keywords": ["python", "rateil", "scripting", "streaming"] },
         { "name": "RESTful Design", "level": "Working", "keywords": ["http", "json", "endpoints", "api", "integration"] },
-        { "name": "Modular Architecture", "level": "Proficient", "keywords": ["clean code", "separation of concerns", "maintainable"] },
-        { "name": "ATS & PDF Workflows", "level": "Working", "keywords": ["pdf", "parsing", "structured data", "json schema"] }
+        { "name": "Modular Architecture", "level": "Proficient", "keywords": ["clean code", "separation of concerns", "maintainable"] }
       ]
     },
     {
       "id": "sg-clinical",
-      "title": "Medical & Domain",
+      "title": "Medical & Leadership",
       "badge": "Clinical",
-      "description": "Healthcare context guiding practical, human-centered software design.",
+      "description": "Healthcare training, community outreach, and academic coordination.",
       "skills": [
-        { "name": "Clinical Reasoning", "level": "Training", "keywords": ["medicine", "healthcare", "diagnostics", "patient"] },
-        { "name": "Medical Education Tools", "level": "Proficient", "keywords": ["mcq", "active recall", "learning", "quiz"] },
-        { "name": "HealthTech Translation", "level": "Core", "keywords": ["workflow", "usability", "clinical software", "bridge"] }
+        { "name": "Clinical Training (MBBS)", "level": "Training", "keywords": ["medicine", "healthcare", "third year", "diagnostics"] },
+        { "name": "First Aid & Emergency", "level": "Working", "keywords": ["response", "triage", "community", "safety"] },
+        { "name": "Public Health Outreach", "level": "Proficient", "keywords": ["dengue", "awareness", "vector control", "volunteering"] },
+        { "name": "Academic Leadership", "level": "Proficient", "keywords": ["secretary", "peer support", "score", "team coordination"] }
       ]
     }
   ],
   "sections": [
+    {
+      "id": "sec-experience",
+      "type": "entries",
+      "title": "WORK EXPERIENCE",
+      "category": "experience",
+      "visible": true,
+      "entries": [
+        {
+          "id": "exp-kordofan-sec",
+          "title": "Academic Secretary, Medical Students' Family Batch 31",
+          "organization": "University of Kordofan",
+          "location": "",
+          "startDate": "Jun 2022",
+          "endDate": "Oct 2022",
+          "subtitle": "",
+          "url": "",
+          "bullets": [
+            "Coordinated academic activities and peer support for medical students.",
+            "Organized study sessions and liaised with faculty for curriculum alignment.",
+            "Led communication between student body and administration."
+          ],
+          "tags": ["Leadership", "Coordination"]
+        },
+        {
+          "id": "exp-kordofan-vol",
+          "title": "Community Health Volunteer",
+          "organization": "University of Kordofan & Ministry of Health, North Kordofan",
+          "location": "",
+          "startDate": "",
+          "endDate": "",
+          "subtitle": "",
+          "url": "",
+          "bullets": [
+            "Participated in public health campaigns on dengue fever prevention.",
+            "Delivered educational sessions and distributed awareness materials.",
+            "Assisted in vector control efforts and field coordination."
+          ],
+          "tags": ["Public Health", "Volunteering"]
+        }
+      ]
+    },
     {
       "id": "sec-education",
       "type": "entries",
@@ -170,29 +276,98 @@
       "visible": true,
       "entries": [
         {
-          "id": "edu-1",
-          "title": "Medical Degree Program",
-          "organization": "Faculty of Medicine",
+          "id": "edu-mbbs",
+          "title": "Bachelor of Medicine, Bachelor of Surgery (MBBS)",
+          "organization": "National University",
           "location": "",
           "startDate": "",
           "endDate": "Present",
-          "subtitle": "Medical Student",
+          "subtitle": "Third Year",
           "url": "",
           "bullets": [
-            "Combining medical training with independent open-source software development in Python and Django.",
-            "Applying clinical reasoning to design practical healthcare and medical education web tools."
+            "Combining medical training with independent open-source software development in Python and Django."
           ],
           "tags": ["Medicine", "Clinical Training"]
+        },
+        {
+          "id": "edu-fcc",
+          "title": "Certification — Responsive Web Design",
+          "organization": "freeCodeCamp",
+          "location": "Online",
+          "startDate": "",
+          "endDate": "April 2022",
+          "subtitle": "",
+          "url": "",
+          "bullets": [
+            "Completed coursework in HTML, CSS, Flexbox, Grid, Responsive Layouts, and Accessibility."
+          ],
+          "tags": ["HTML", "CSS", "Accessibility"]
+        },
+        {
+          "id": "edu-harvard",
+          "title": "No Degree — Web Development / Web Programming",
+          "organization": "Harvard University (via edX)",
+          "location": "Online",
+          "startDate": "",
+          "endDate": "Feb 2020",
+          "subtitle": "",
+          "url": "",
+          "bullets": [
+            "Completed coursework in Python, JavaScript, SQL, Django, APIs, Git, and Flask."
+          ],
+          "tags": ["Python", "Django", "Flask", "SQL"]
+        },
+        {
+          "id": "edu-mit",
+          "title": "No Degree — Introduction to Computer Science",
+          "organization": "MIT (via edX)",
+          "location": "Online",
+          "startDate": "",
+          "endDate": "2021",
+          "subtitle": "",
+          "url": "",
+          "bullets": [
+            "Completed coursework in Python, Algorithms, Data Structures, Computational Thinking, and Recursion."
+          ],
+          "tags": ["Python", "Algorithms", "Data Structures"]
         }
       ]
     },
     {
       "id": "sec-projects",
       "type": "entries",
-      "title": "SELECTED PROJECTS",
+      "title": "PROJECTS",
       "category": "projects",
       "visible": true,
       "entries": [
+        {
+          "id": "cvp-quizzer",
+          "title": "Quizzer Pro",
+          "organization": "Personal Project",
+          "location": "",
+          "startDate": "",
+          "endDate": "Dec 2025",
+          "subtitle": "Creator & Developer",
+          "url": "",
+          "bullets": [
+            "Application for adaptive learning and quiz management."
+          ],
+          "tags": ["Adaptive Learning", "EdTech"]
+        },
+        {
+          "id": "cvp-rateil",
+          "title": "Rateil CLI App",
+          "organization": "Open Source",
+          "location": "",
+          "startDate": "",
+          "endDate": "May 2024",
+          "subtitle": "Creator & Developer",
+          "url": "",
+          "bullets": [
+            "Command-line application for broadcasting Qur'an recitations to YouTube and Facebook."
+          ],
+          "tags": ["Python", "CLI", "Automation"]
+        },
         {
           "id": "cvp-mcquiz",
           "title": "McQuiz — Interactive Study Platform",
@@ -210,63 +385,80 @@
         },
         {
           "id": "cvp-ats",
-          "title": "Portfolio & Dynamic ATS CV Studio",
+          "title": "ATS CV Builder & Studio",
           "organization": "Open Source / GitHub Pages",
           "location": "Remote",
           "startDate": "2026",
           "endDate": "Present",
           "subtitle": "Creator & Developer",
-          "url": "https://alielfatih.github.io/cv/",
+          "url": "https://alielfatih.github.io/cv-builder/",
           "bullets": [
-            "Engineered a single-source JSON portfolio and modular, profession-agnostic CV builder supporting Medical, Engineering, and Academic templates.",
+            "Engineered a standalone, profession-agnostic CV builder supporting Medical, Engineering, and Academic templates with multiple local drafts.",
             "Implemented a zero-dependency client-side PDF 1.4 generator and round-trip parser producing selectable, strictly ATS-parseable PDFs."
           ],
           "tags": ["JavaScript", "JSON Schema", "PDF 1.4", "ATS"]
-        },
-        {
-          "id": "cvp-django",
-          "title": "Modular Python & Django Web Applications",
-          "organization": "Open Source Repositories",
-          "location": "GitHub",
-          "startDate": "Ongoing",
-          "endDate": "Present",
-          "subtitle": "Software Developer",
-          "url": "https://github.com/alielfatih",
-          "bullets": [
-            "Developed clean, maintainable web applications using Python and Django to solve practical real-world problems.",
-            "Applied modular architecture, relational data modeling, and clear documentation across open-source projects."
-          ],
-          "tags": ["Python", "Django", "SQL"]
         }
       ]
     },
     {
       "id": "sec-skills",
       "type": "skills",
-      "title": "TECHNICAL SKILLS",
+      "title": "SKILLS",
       "category": "skills",
       "visible": true,
       "entries": [
         {
-          "id": "sk-1",
-          "title": "Web Frameworks",
-          "items": ["Python", "Django"]
+          "id": "sk-lang",
+          "title": "Languages",
+          "items": ["Arabic (Native)", "English", "Russian"]
         },
         {
-          "id": "sk-2",
-          "title": "Core Languages",
-          "items": ["JavaScript", "HTML5", "CSS3", "SQL"]
+          "id": "sk-clinical",
+          "title": "Clinical & Public Health",
+          "items": [
+            "Clinical Training (MBBS, Third Year)",
+            "First Aid & Emergency Response",
+            "Community Health Outreach",
+            "Public Health Campaigns (Dengue Awareness & Control)"
+          ]
         },
         {
-          "id": "sk-3",
-          "title": "Engineering & Tools",
-          "items": ["Git", "GitHub Pages", "REST APIs", "Modular Architecture", "JSON Schema", "ATS/PDF Workflows"]
+          "id": "sk-tech",
+          "title": "Technical & Programming",
+          "items": [
+            "Python (CLI Development, Automation)",
+            "Web Development (HTML, CSS, Flexbox, Grid, Responsive Design)",
+            "JavaScript",
+            "SQL",
+            "Django",
+            "Flask",
+            "Git & Version Control",
+            "App Development (Rateil CLI, Quizzer Pro)"
+          ]
         },
         {
-          "id": "sk-4",
-          "title": "Domain Focus",
-          "items": ["Healthcare Technology", "Medical Education Tools", "Open-Source Software"]
+          "id": "sk-lead",
+          "title": "Leadership & Soft Skills",
+          "items": [
+            "Academic Leadership (Secretary, Batch 31)",
+            "Team Coordination & Peer Support",
+            "Research Exchange (Ko-MSA SCORE Member)",
+            "Volunteer Management & Community Engagement"
+          ]
         }
+      ]
+    },
+    {
+      "id": "sec-training",
+      "type": "list",
+      "title": "TRAINING & MEMBERSHIPS",
+      "category": "training",
+      "visible": true,
+      "items": [
+        "RCSEd affiliate member",
+        "Memberships: NuMSA, NuMSA SCORE, KoMSA, Ko-MSA SCORE, Ashartak Bitafrig Organization",
+        "Workshops & Training: Accreditation, Dengue Fever, First Aid",
+        "Additional Courses: HP Life AI course, Qur'an study programs, and additional online learning"
       ]
     }
   ]

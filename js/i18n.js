@@ -15,6 +15,8 @@ export const TRANSLATIONS = {
     "skip.editor": "Skip to editor",
     "skip.parser": "Skip to parser",
 
+    "nav.myCv": "My CV",
+    "nav.allProjects": "All Projects",
     "nav.portfolio": "Portfolio",
     "nav.projects": "Projects",
     "nav.skills": "Skills & Tools",
@@ -34,16 +36,33 @@ export const TRANSLATIONS = {
 
     "hero.availability": "Open to HealthTech & open-source collaborations",
     "hero.titleHtml": 'Bridging <span class="accent-grad">Medicine</span> &amp; Software Engineering',
-    "hero.summary": "I'm Ali Elfatih, a medical student and software developer bridging healthcare and technology. I build clean, open-source web applications using Python and Django designed to solve real-world problems with reliable, modular code.",
+    "hero.summary": "A third-year medical student with technical expertise in web development and adaptive learning tools. Experienced in leadership, volunteering, and building open-source projects bridging medicine and technology.",
     "hero.ctaViewCv": "View ATS CV",
     "hero.ctaBuildCv": "Build Your Own CV",
     "hero.ctaProjects": "Explore Projects ↓",
     "hero.profileCardHead": "CLINICAL & ENGINEERING PROFILE",
     "hero.importPdf": "Import PDF →",
 
-    "projects.eyebrow": "Core Work",
-    "projects.title": "Projects & Case Studies",
-    "projects.lead": "Practical open-source web applications and developer tools shaped by clinical problem-solving and clean modular code.",
+    "projects.viewAll": "View All Projects →",
+    "projects.eyebrow": "Selected Work",
+    "projects.title": "Selected Projects",
+    "projects.lead": "Highlighted open-source web applications and developer tools shaped by clinical problem-solving and clean modular code.",
+    "projects.allEyebrow": "Complete Archive",
+    "projects.allTitle": "All Projects",
+    "projects.allLead": "Every software project, clinical tool, CLI utility, and open-source experiment.",
+    "projects.searchPlaceholder": "Search projects or tech stack…",
+    "projects.addProject": "+ Add Project",
+    "projects.resetLocal": "Reset Local Additions",
+    "projects.frontendEyebrow": "UI & Design Showcase",
+    "projects.frontendTitle": "Front-End Design Work",
+    "projects.frontendLead": "Interactive front-end designs hosted on GitHub with live embedded previews and source repositories.",
+    "projects.previewLive": "Live Preview",
+    "projects.desktop": "Desktop",
+    "projects.mobile": "Mobile",
+    "projects.openNewTab": "Open in New Tab ↗",
+    "projects.addModalTitle": "Add a New Project or Design",
+    "projects.addModalDesc": "Preview your addition immediately in the browser, then download the updated data.json or copy the snippet to commit to GitHub Pages.",
+    "projects.localAddedBadge": "{n} local preview item(s) — export data.json to persist",
     "projects.loading": "Loading projects…",
     "projects.caseStudy": "Case Study",
     "projects.liveDemo": "Live Demo ↗",
@@ -96,8 +115,10 @@ export const TRANSLATIONS = {
     "footer.navHeading": "Navigation",
     "footer.copy": "Copy",
     "footer.availabilityDetails": "Available for Python/Django engineering, clinical tool prototyping, and medical education software.",
-    "footer.navProjects": "Projects & Case Studies",
+    "footer.navProjects": "Selected Projects",
+    "footer.navAllProjects": "All Projects (/projects/)",
     "footer.navSkills": "Skills & Interactive Utility",
+    "footer.navMyCv": "My CV (/mycv/)",
     "footer.navCv": "ATS CV Viewer (/cv/)",
     "footer.navEditor": "CV Builder (/cv-editor/)",
     "footer.navParser": "PDF / Text Parser (/cv-parser/)",
@@ -291,6 +312,8 @@ export const TRANSLATIONS = {
     "skip.editor": "انتقل إلى المحرر",
     "skip.parser": "انتقل إلى المحلل",
 
+    "nav.myCv": "سيرتي الذاتية",
+    "nav.allProjects": "كل المشاريع",
     "nav.portfolio": "المعرض",
     "nav.projects": "المشاريع",
     "nav.skills": "المهارات والأدوات",
@@ -310,16 +333,33 @@ export const TRANSLATIONS = {
 
     "hero.availability": "متاح للتعاون في التقنية الصحية والمشاريع مفتوحة المصدر",
     "hero.titleHtml": 'الجسر بين <span class="accent-grad">الطب</span> وهندسة البرمجيات',
-    "hero.summary": "أنا علي الفاتح، طالب طب ومطور برمجيات أربط بين الرعاية الصحية والتقنية. أبني تطبيقات ويب نظيفة ومفتوحة المصدر باستخدام Python وDjango لحل مشكلات واقعية بشيفرة موثوقة وقابلة للتوسع.",
+    "hero.summary": "طالب طب في السنة الثالثة بخبرة تقنية في تطوير الويب وأدوات التعلم التكيّفي. لدي خبرة في القيادة والعمل التطوعي وبناء مشاريع مفتوحة المصدر تربط بين الطب والتقنية.",
     "hero.ctaViewCv": "عرض السيرة (ATS)",
     "hero.ctaBuildCv": "أنشئ سيرتك الذاتية",
     "hero.ctaProjects": "استكشف المشاريع ↓",
     "hero.profileCardHead": "الملف الطبي والهندسي",
     "hero.importPdf": "استيراد PDF ←",
 
-    "projects.eyebrow": "الأعمال الأساسية",
-    "projects.title": "المشاريع ودراسات الحالة",
-    "projects.lead": "تطبيقات ويب عملية ومفتوحة المصدر وأدوات للمطورين مستلهمة من التفكير السريري وهندسة البرمجيات النظيفة.",
+    "projects.viewAll": "عرض جميع المشاريع ←",
+    "projects.eyebrow": "أعمال مختارة",
+    "projects.title": "مشاريع مختارة",
+    "projects.lead": "أبرز تطبيقات الويب مفتوحة المصدر وأدوات المطورين المستلهمة من التفكير السريري وهندسة البرمجيات النظيفة.",
+    "projects.allEyebrow": "الأرشيف الكامل",
+    "projects.allTitle": "جميع المشاريع",
+    "projects.allLead": "كافة المشاريع البرمجية والأدوات السريرية وتطبيقات سطر الأوامر مفتوحة المصدر.",
+    "projects.searchPlaceholder": "ابحث في المشاريع أو التقنيات…",
+    "projects.addProject": "+ إضافة مشروع",
+    "projects.resetLocal": "مسح الإضافات المحلية",
+    "projects.frontendEyebrow": "معرض الواجهات والتصميم",
+    "projects.frontendTitle": "أعمال تصميم الواجهات الأمامية",
+    "projects.frontendLead": "تصاميم واجهات تفاعلية مستضافة على GitHub مع معاينة حية مدمجة وروابط الشيفرة المصدرية.",
+    "projects.previewLive": "معاينة حية",
+    "projects.desktop": "سطح المكتب",
+    "projects.mobile": "الهاتف",
+    "projects.openNewTab": "فتح في تبويب جديد ↗",
+    "projects.addModalTitle": "إضافة مشروع أو تصميم جديد",
+    "projects.addModalDesc": "عاين الإضافة فوراً داخل المتصفح، ثم حمّل ملف data.json المحدّث أو انسخ المقطع لحفظه في GitHub Pages.",
+    "projects.localAddedBadge": "{n} عنصر مضاف محلياً — صدّر data.json للحفظ الدائم",
     "projects.loading": "جارٍ تحميل المشاريع…",
     "projects.caseStudy": "دراسة حالة",
     "projects.liveDemo": "معاينة حية ↗",
@@ -372,8 +412,10 @@ export const TRANSLATIONS = {
     "footer.navHeading": "التنقل",
     "footer.copy": "نسخ",
     "footer.availabilityDetails": "متاح لمشاريع Python/Django، ونمذجة الأدوات السريرية، وبرمجيات التعليم الطبي.",
-    "footer.navProjects": "المشاريع ودراسات الحالة",
+    "footer.navProjects": "مشاريع مختارة",
+    "footer.navAllProjects": "جميع المشاريع (/projects/)",
     "footer.navSkills": "المهارات والأدوات التفاعلية",
+    "footer.navMyCv": "سيرتي الذاتية (/mycv/)",
     "footer.navCv": "عارض السيرة (/cv/)",
     "footer.navEditor": "منشئ السيرة (/cv-editor/)",
     "footer.navParser": "محلل السيرة (/cv-parser/)",
@@ -564,27 +606,12 @@ export const TRANSLATIONS = {
  * Keeps technical identifiers (Python, Django, SQL, McQuiz, ATS) untouched.
  */
 export const AR_PROFILE_CONTENT = {
-  fullName: "علي الفاتح",
-  headline: "طالب طب ومطور برمجيات",
-  location: "عن بُعد / حول العالم",
-  availability: {
-    label: "متاح للتعاون في التقنية الصحية والمشاريع مفتوحة المصدر",
-    details: "متاح لمشاريع Python/Django، ونمذجة الأدوات السريرية، وبرمجيات التعليم الطبي."
-  },
-  summary:
-    "أنا علي الفاتح، طالب طب ومطور برمجيات أربط بين الرعاية الصحية والتقنية. أبني تطبيقات ويب نظيفة ومفتوحة المصدر باستخدام Python وDjango لحل مشكلات واقعية بشيفرة موثوقة وقابلة للتوسع.",
-  highlights: [
-    { code: "DISC-01", label: "تركيز مزدوج", value: "طب + برمجة", detail: "تدريب سريري وهندسة ويب متكاملة" },
-    { code: "CORE-02", label: "التقنية الأساسية", value: "Python / Django", detail: "تطبيقات ويب مرنة وواجهات برمجية نظيفة" },
-    { code: "DIST-03", label: "المنهج", value: "مفتوح المصدر", detail: "شيفرة مقروءة وسهلة الصيانة" },
-    { code: "DOC-04", label: "نظام السيرة", value: "PDF لـ ATS", detail: "بنية JSON موحدة قابلة لإعادة التحرير" }
-  ],
   projects: {
     "proj-mcquiz": {
       title: "McQuiz",
       summary: "منصة تفاعلية لأسئلة الاختيار من متعدد مستضافة على GitHub Pages لدعم الاستذكار النشط والتحضير المركّز للامتحانات.",
       problem: "يحتاج طلاب الطب والتخصصات التقنية إلى طريقة سريعة وخالية من التشتيت للتدرب على أسئلة MCQ من أي جهاز.",
-      approach: "تصميم واجهة ويب خفيفة تعمل من جهة العميل على المسار /McQuiz/ مع تغذية راجعة فورية وتجربة سلسة على الجوال.",
+      approach: "تصميم واجهة ويب خفيفة تعمل من جهة العميل على المسار /McQuiz/ مع تصحيح وملاحظات فورية وتجربة سلسة على الجوال.",
       outcomes: [
         "نشر مباشر على GitHub Pages للوصول الفوري دون إعدادات",
         "جلسات دراسة سريعة ومتجاوبة على الهاتف والحاسوب",
@@ -592,14 +619,36 @@ export const AR_PROFILE_CONTENT = {
       ]
     },
     "proj-ats-cv": {
-      title: "معرض الأعمال واستوديو السيرة الذاتية (ATS)",
-      summary: "معرض أعمال مرتبط بملف JSON مركزي مع عارض سيرة متوافق مع ATS، ومنشئ مرن لكل التخصصات، ومولّد ومحلل PDF داخل المتصفح.",
-      problem: "غالباً ما يضطر المطورون والأطباء لإدارة صفحات وسير منفصلة، كما أن ملفات PDF المصورة تفشل في أنظمة تتبع المتقدمين (ATS).",
-      approach: "تطوير بنية JSON واحدة تربط المعرض (/) والعارض (/cv/) والسيرة الصافية (/mycv/) والمنشئ (/cv-editor/) والمحلل (/cv-parser/) مع مولد PDF 1.4 نقي.",
+      title: "منشئ واستوديو السيرة الذاتية (ATS)",
+      summary: "منشئ سيرة ذاتية مستقل ومرن لكل التخصصات مع عارض متوافق مع ATS ومنشئ ومحلل PDF داخل المتصفح.",
+      problem: "غالباً ما يضطر المطورون والأطباء لإدارة سير ذاتية منفصلة، كما أن ملفات PDF المصورة تفشل في أنظمة تتبع المتقدمين (ATS).",
+      approach: "فصل الاستوديو في مجلد مستقل (/cv-builder/) يضم العارض والمنشئ والمحلل مع منشئ PDF 1.4 نقي واستيراد بلا فقدان بيانات.",
       outcomes: [
         "لا يحتاج إلى خادم خلفي — يعمل بالكامل في المتصفح",
         "ينتج ملفات PDF نصية قابلة للتحديد والتحليل بخطوط قياسية",
         "يدعم قوالب طبية وهندسية وأكاديمية ومخصصة"
+      ]
+    },
+    "proj-quizzer-pro": {
+      title: "Quizzer Pro",
+      summary: "تطبيق للتعلم التكيّفي وإدارة الاختبارات لتنظيم المحتوى الدراسي وتعزيز الاستيعاب.",
+      problem: "تعامل أوراق الاختبارات التقليدية جميع المواضيع بالتساوي مما يبطئ التحضير للامتحانات الكثيفة.",
+      approach: "تنظيم مجموعات الأسئلة ومسارات التعلم التكيّفي لمساعدة المتعلم على التركيز على نقاط الضعف وتتبع الإتقان.",
+      outcomes: [
+        "سير عمل للتعلم التكيّفي مخصص للتحضير للامتحانات",
+        "إنشاء وإدارة مبسطة للاختبارات",
+        "مصمم لجلسات مراجعة سريعة ومركّزة"
+      ]
+    },
+    "proj-rateil-cli": {
+      title: "تطبيق Rateil CLI",
+      summary: "تطبيق سطر أوامر لبث تلاوات القرآن الكريم مباشرة إلى YouTube وFacebook.",
+      problem: "يتطلب إعداد بث متواصل لتلاوات القرآن على عدة منصات خطوات يدوية متكررة في برامج البث التقليدية.",
+      approach: "تطوير أداة أتمتة بلغة Python تعمل من سطر الأوامر لتبسيط إدارة البث ونشره إلى YouTube وFacebook.",
+      outcomes: [
+        "أتمتة البث متعدد المنصات إلى YouTube وFacebook",
+        "سير عمل خفيف ومناسب للأجهزة محدودة الموارد",
+        "بنية سطر أوامر نظيفة وقابلة للبرمجة"
       ]
     },
     "proj-django-core": {
@@ -618,8 +667,23 @@ export const AR_PROFILE_CONTENT = {
     "sg-frameworks": { title: "أطر عمل الويب", badge: "أساسي", description: "التقنيات الأساسية لتطوير تطبيقات الويب والأنظمة الخلفية." },
     "sg-languages": { title: "اللغات الأساسية", badge: "لغات", description: "اللغات المستخدمة في تطوير الويب وقواعد البيانات والواجهات." },
     "sg-tooling": { title: "الهندسة والأدوات", badge: "سير العمل", description: "ممارسات تسليم البرمجيات الموثوقة والتعاون مفتوح المصدر." },
-    "sg-clinical": { title: "الطب والمجال الصحي", badge: "سريري", description: "السياق الطبي الذي يوجّه تصميم برمجيات عملية تتمحور حول الإنسان." }
+    "sg-clinical": { title: "الطب والقيادة", badge: "سريري", description: "التدريب الصحي والتطوع المجتمعي والتنسيق الأكاديمي." }
   },
+  highlights: [
+    { code: "DISC-01", label: "تركيز مزدوج", value: "MBBS + برمجة", detail: "طالب طب في السنة الثالثة ومطور برمجيات" },
+    { code: "CORE-02", label: "التقنية الأساسية", value: "Python / Django", detail: "تطبيقات ويب مرنة وFlask وSQL وAPIs" },
+    { code: "DIST-03", label: "المنهج", value: "مفتوح المصدر", detail: "شيفرة مقروءة وسهلة الصيانة" },
+    { code: "DOC-04", label: "القيادة", value: "مجتمعي وطبي", detail: "أمين أكاديمي ومتطوع في الصحة العامة" }
+  ],
+  fullName: "علي الفاتح علي أحمد",
+  headline: "طالب طب (السنة الثالثة) ومطور برمجيات",
+  location: "أم روابة",
+  availability: {
+    label: "متاح للتعاون في التقنية الصحية والمشاريع مفتوحة المصدر",
+    details: "متاح لمشاريع Python/Django، ونمذجة الأدوات السريرية، وبرمجيات التعليم الطبي."
+  },
+  summary:
+    "طالب طب في السنة الثالثة بخبرة تقنية في تطوير الويب وأدوات التعلم التكيّفي. لدي خبرة في القيادة والعمل التطوعي وبناء مشاريع مفتوحة المصدر تربط بين الطب والتقنية.",
   skillLevels: {
     Core: "أساسي",
     Proficient: "متقن",

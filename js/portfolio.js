@@ -171,7 +171,10 @@ function renderHeroAndFooter(raw) {
 
 function renderProjects(rawProjects = []) {
   const data = localizedData({ ...activeData, projects: rawProjects });
-  const projects = data.projects || [];
+  const allProjects = data.projects || [];
+  // Show only selected (featured) projects on the main portfolio landing page
+  const featured = allProjects.filter((p) => p.featured === true);
+  const projects = featured.length ? featured : allProjects.slice(0, 3);
   const filtersEl = document.getElementById("project-filters");
   const gridEl = document.getElementById("projects-grid");
   if (!filtersEl || !gridEl) return;

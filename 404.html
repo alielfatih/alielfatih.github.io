@@ -87,19 +87,30 @@
       <p>This route doesn't exist or may have moved. Jump back to a valid page below.</p>
       <div class="actions">
         <a class="primary" href="/">Portfolio</a>
-        <a href="/cv/">ATS CV Viewer</a>
-        <a href="/cv-editor/">CV Builder</a>
+        <a href="/projects/">All Projects</a>
+        <a href="/mycv/">My CV</a>
         <a href="/McQuiz/">Open McQuiz</a>
       </div>
     </main>
     <script>
-      /* Preserve case-insensitive redirects for GitHub Pages project repos and CV Studio routes. */
-      const apps = ["McQuiz", "cv", "mycv", "cv-editor", "cv-parser"];
+      /* Preserve case-insensitive redirects and legacy CV Studio route redirects. */
+      const legacyMap = {
+        cv: "/cv-builder/cv/",
+        "cv-editor": "/cv-builder/cv-editor/",
+        "cv-parser": "/cv-builder/cv-parser/"
+      };
+      const apps = ["McQuiz", "mycv", "projects", "cv-builder"];
       const seg = location.pathname.split("/")[1] || "";
-      const m = apps.find((a) => a.toLowerCase() === seg.toLowerCase());
-      if (m && m !== seg) {
+      const segLower = seg.toLowerCase();
+      if (legacyMap[segLower]) {
         document.getElementById("m").innerHTML = "<h1>Redirecting…</h1>";
-        location.replace("/" + m + location.pathname.slice(seg.length + 1) + location.search + location.hash);
+        location.replace(legacyMap[segLower] + location.search + location.hash);
+      } else {
+        const m = apps.find((a) => a.toLowerCase() === segLower);
+        if (m && m !== seg) {
+          document.getElementById("m").innerHTML = "<h1>Redirecting…</h1>";
+          location.replace("/" + m + location.pathname.slice(seg.length + 1) + location.search + location.hash);
+        }
       }
     </script>
   </body>

@@ -63,8 +63,17 @@ function detectCvDirection(data) {
 
 export function renderCvPaperHtml(data) {
   const profile = data?.profile || {};
+  const meta = data?.meta || {};
   const cvDir = detectCvDirection(data);
-  const fontClass = data?.meta?.cvFont === "serif" ? "cv-font-serif" : "";
+  const fontClass = meta.cvFont === "serif" ? "cv-font-serif" : "";
+  const accentClass = ["teal", "navy", "charcoal", "burgundy"].includes(meta.accentColor)
+    ? `cv-accent-${meta.accentColor}`
+    : "cv-accent-teal";
+  const densityClass = ["compact", "standard", "spacious"].includes(meta.density)
+    ? `cv-density-${meta.density}`
+    : "cv-density-standard";
+  const alignClass = meta.headerAlign === "center" ? "cv-align-center" : "";
+  const sep = ["•", "|", "–"].includes(meta.contactSep) ? meta.contactSep : "•";
   const contactItems = getContactItems(profile);
   const summaryText = (profile.cvSummary || profile.summary || "").trim();
   const visibleSections = (data?.sections || []).filter((s) => s.visible !== false);
@@ -77,7 +86,7 @@ export function renderCvPaperHtml(data) {
       }
       return `<span>${escapeHtml(item.label)}</span>`;
     })
-    .join('<span aria-hidden="true">•</span>');
+    .join(`<span aria-hidden="true">${escapeHtml(sep)}</span>`);
 
   const summaryHeading = cvDir === "rtl" ? "نبذة مهنية" : "SUMMARY";
   const summaryHtml = summaryText
@@ -161,7 +170,7 @@ export function renderCvPaperHtml(data) {
     })
     .join("");
 
-  return `<article class="cv-paper ${fontClass}" id="cv-paper" dir="${cvDir}">
+  return `<article class="cv-paper ${fontClass} ${accentClass} ${densityClass} ${alignClass}" id="cv-paper" dir="${cvDir}">
     <header class="cv-doc-header">
       <h1 class="cv-doc-name" dir="auto">${escapeHtml(profile.fullName || (getLang() === "ar" ? "اسمك الكامل" : "Your Name"))}</h1>
       ${profile.headline ? `<div class="cv-doc-headline" dir="auto">${escapeHtml(profile.headline)}</div>` : ""}

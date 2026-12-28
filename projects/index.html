@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>All Projects &amp; Front-End Designs — Ali Elfatih</title>
+    <meta name="description" content="Complete archive of Ali Elfatih's software projects, clinical tools, CLI apps, and GitHub-hosted front-end design work with live previews." />
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("ae_theme_pref");
+          if (t !== "light" && t !== "dark") {
+            t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          document.documentElement.setAttribute("data-theme", t);
+          var l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("ae_lang_pref") || "en";
+          if (l !== "ar" && l !== "en") l = "en";
+          document.documentElement.lang = l;
+          document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../css/tokens.css?v=5" />
+    <link rel="stylesheet" href="../css/base.css?v=5" />
+    <link rel="stylesheet" href="../css/portfolio.css?v=5" />
+    <link rel="stylesheet" href="../css/projects.css?v=5" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip.content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <path d="M11 52.5L31.5 32" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" />
+              <path d="M29.2 29.7L50.5 8.5C53.8 14.8 52.2 23.8 45.2 30.8C41.4 34.6 36.8 36.3 32.3 35.4Z" fill="currentColor" fill-opacity="0.32" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+              <path d="M32 50H37.2L39.8 44.5L43.2 54.5L46 48.2L47.8 50H54" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-meta">
+            <span data-i18n="brand.name">Ali Elfatih</span>
+            <span class="brand-sub" data-i18n="brand.sub">Med × Software</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" data-site-nav aria-label="Primary">
+          <a class="nav-link" href="../" data-i18n="nav.portfolio">Portfolio</a>
+          <a class="nav-link is-active" href="./" data-i18n="nav.allProjects">All Projects</a>
+          <a class="nav-link" href="../mycv/" target="_blank" rel="noopener noreferrer" data-i18n="nav.myCv">My CV</a>
+          <a class="nav-link" href="../#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="lang-btn" data-lang-toggle aria-label="Switch language to Arabic">عربي</button>
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle color theme">
+            <span data-theme-icon></span>
+          </button>
+          <a class="btn btn-primary btn-sm btn-cv-cta" href="../mycv/" target="_blank" rel="noopener noreferrer" data-i18n="nav.myCv">My CV</a>
+          <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="projects-hero">
+        <div class="container">
+          <div class="projects-hero-inner">
+            <div>
+              <span class="eyebrow" data-i18n="projects.allEyebrow">Complete Archive</span>
+              <h1 data-i18n="projects.allTitle">All Projects</h1>
+              <p class="section-lead" data-i18n="projects.allLead">
+                Every software project, clinical tool, CLI utility, and open-source experiment.
+              </p>
+            </div>
+            <div class="projects-hero-actions">
+              <button type="button" class="btn btn-primary" id="open-add-modal-btn" data-i18n="projects.addProject">+ Add Project</button>
+              <a class="btn btn-secondary" href="../">← <span data-i18n="nav.portfolio">Portfolio</span></a>
+            </div>
+          </div>
+
+          <div class="local-banner" id="local-additions-banner" hidden>
+            <span id="local-additions-text"></span>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+              <button type="button" class="btn btn-sm btn-primary" id="export-full-json-btn">Download data.json</button>
+              <button type="button" class="btn btn-sm btn-danger" id="reset-local-projects-btn" data-i18n="projects.resetLocal">Reset Local Additions</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- All Projects Grid -->
+      <section class="section" aria-labelledby="all-projects-heading">
+        <div class="container">
+          <div class="projects-toolbar">
+            <div class="projects-search">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              <input id="project-search-input" class="input" type="search" data-i18n-placeholder="projects.searchPlaceholder" placeholder="Search projects or tech stack…" autocomplete="off" />
+            </div>
+            <div class="filter-bar" id="all-project-filters" role="group" aria-label="Filter projects by category"></div>
+          </div>
+
+          <h2 id="all-projects-heading" class="sr-only">All Projects List</h2>
+          <div class="projects-grid" id="all-projects-grid">
+            <div class="empty-state" data-i18n="projects.loading">Loading projects…</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Front-End Design Work with Live Preview -->
+      <section class="section section-alt" id="frontend-designs" aria-labelledby="designs-heading">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow" data-i18n="projects.frontendEyebrow">UI &amp; Design Showcase</span>
+              <h2 id="designs-heading" data-i18n="projects.frontendTitle">Front-End Design Work</h2>
+              <p class="section-lead" data-i18n="projects.frontendLead">
+                Interactive front-end designs hosted on GitHub with live embedded previews and source repositories.
+              </p>
+            </div>
+            <button type="button" class="btn btn-secondary" id="open-add-design-btn">+ Add Design</button>
+          </div>
+
+          <div class="designs-grid" id="frontend-designs-grid">
+            <div class="empty-state" data-i18n="projects.loading">Loading designs…</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="border-top:0;">
+          <span>© <span id="footer-year">2026</span> Ali Elfatih Ali Ahmed</span>
+          <span class="mono" style="font-size:0.78rem;display:flex;gap:1rem;">
+            <a href="../">Portfolio</a>
+            <a href="../mycv/" target="_blank" rel="noopener noreferrer">My CV</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Case Study Modal -->
+    <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <div style="display:flex;gap:0.45rem;margin-bottom:0.4rem;" id="modal-badges"></div>
+            <h3 id="modal-title" style="font-size:1.35rem;">Project Title</h3>
+          </div>
+          <button type="button" class="icon-btn" id="modal-close" aria-label="Close case study">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- Live Front-End Preview Modal -->
+    <div class="modal-backdrop" id="preview-modal" role="dialog" aria-modal="true" aria-labelledby="preview-modal-title">
+      <div class="modal-dialog modal-dialog--wide">
+        <div class="modal-header" style="align-items:center;margin-bottom:0.85rem;">
+          <div>
+            <h3 id="preview-modal-title" style="font-size:1.18rem;">Live Preview</h3>
+            <div class="mono" id="preview-modal-url" style="font-size:0.74rem;color:var(--text-muted);"></div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.45rem;align-items:center;">
+            <button type="button" class="btn btn-sm btn-primary" id="vp-desktop-btn" data-i18n="projects.desktop">Desktop</button>
+            <button type="button" class="btn btn-sm btn-secondary" id="vp-mobile-btn" data-i18n="projects.mobile">Mobile</button>
+            <a class="btn btn-sm btn-secondary" id="preview-open-tab" href="#" target="_blank" rel="noopener noreferrer" data-i18n="projects.openNewTab">Open in New Tab ↗</a>
+            <a class="btn btn-sm btn-ghost" id="preview-open-repo" href="#" target="_blank" rel="noopener noreferrer" data-i18n="projects.code">Code</a>
+            <button type="button" class="icon-btn" id="preview-modal-close" aria-label="Close preview">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="preview-viewport">
+          <iframe id="preview-iframe" class="preview-frame" title="Front-end live preview" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- Easy Add Project / Design Modal -->
+    <div class="modal-backdrop" id="add-modal" role="dialog" aria-modal="true" aria-labelledby="add-modal-title">
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <h3 id="add-modal-title" style="font-size:1.25rem;" data-i18n="projects.addModalTitle">Add a New Project or Design</h3>
+            <p style="font-size:0.84rem;color:var(--text-muted);margin-top:0.2rem;" data-i18n="projects.addModalDesc">
+              Preview your addition immediately in the browser, then download the updated data.json or copy the snippet to commit to GitHub Pages.
+            </p>
+          </div>
+          <button type="button" class="icon-btn" id="add-modal-close" aria-label="Close dialog">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+        <form id="add-project-form" style="display:flex;flex-direction:column;gap:0.85rem;">
+          <div class="add-form-grid">
+            <div class="field">
+              <label for="ap-kind">Entry Type</label>
+              <select id="ap-kind" class="select">
+                <option value="project">Project (All Projects)</option>
+                <option value="design">Front-End Design Work (Live Preview)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ap-title">Title *</label>
+              <input id="ap-title" class="input" type="text" required placeholder="e.g. Clinical Card UI" />
+            </div>
+            <div class="field" data-project-only>
+              <label for="ap-category">Category</label>
+              <select id="ap-category" class="select">
+                <option value="HealthTech">HealthTech</option>
+                <option value="Web Apps">Web Apps</option>
+                <option value="Tools">Tools</option>
+                <option value="Front-End">Front-End</option>
+              </select>
+            </div>
+            <div class="field" data-project-only>
+              <label for="ap-status">Status</label>
+              <select id="ap-status" class="select">
+                <option value="Live">Live</option>
+                <option value="Ongoing">Ongoing</option>
+                <option value="Archive">Archive</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ap-year">Year</label>
+              <input id="ap-year" class="input" type="text" placeholder="2026" value="2026" />
+            </div>
+            <div class="field">
+              <label for="ap-tags">Tags (comma-separated)</label>
+              <input id="ap-tags" class="input" type="text" placeholder="HTML, CSS, JavaScript" />
+            </div>
+            <div class="field">
+              <label for="ap-liveUrl">Live Preview URL (GitHub Pages)</label>
+              <input id="ap-liveUrl" class="input" type="url" dir="ltr" placeholder="https://alielfatih.github.io/my-repo/" />
+            </div>
+            <div class="field">
+              <label for="ap-repoUrl">GitHub Repo URL</label>
+              <input id="ap-repoUrl" class="input" type="url" dir="ltr" placeholder="https://github.com/alielfatih/my-repo" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="ap-summary">Short Summary *</label>
+            <textarea id="ap-summary" class="textarea" rows="2" required placeholder="Concise description of what this project or design does…"></textarea>
+          </div>
+
+          <div class="field" data-project-only>
+            <label style="display:flex;align-items:center;gap:0.5rem;cursor:pointer;">
+              <input id="ap-featured" type="checkbox" />
+              <span>Feature on main portfolio page (Selected Projects)</span>
+            </label>
+          </div>
+
+          <div style="display:flex;flex-wrap:wrap;gap:0.55rem;padding-top:0.35rem;">
+            <button type="submit" class="btn btn-primary">Add &amp; Preview Locally</button>
+            <button type="button" class="btn btn-secondary" id="copy-snippet-btn">Copy JSON Snippet</button>
+            <button type="button" class="btn btn-ghost" id="download-updated-json-btn">Download Updated data.json</button>
+          </div>
+
+          <div id="snippet-wrap" hidden>
+            <div class="field-label" style="margin-bottom:0.25rem;">JSON Snippet (paste into data/data.json)</div>
+            <pre class="snippet-box" id="snippet-output"></pre>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="../js/projects-page.js?v=5"></script>
+  </body>
+</html>
