@@ -65,6 +65,16 @@ export function applyTheme(theme) {
 export function initThemeAndNav() {
   applyTheme(getPreferredTheme());
   initLanguage();
+  // Register root-scope Service Worker so direct navigations to *.md files across
+  // alielfatih.github.io/* (including sub-repos) open in the rendered /md/ viewer.
+  try {
+    const isSecure = location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1";
+    if (isSecure && "serviceWorker" in navigator) {
+      navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {});
+    }
+  } catch {
+    // ignore
+  }
   document.querySelectorAll("[data-theme-toggle]").forEach((btn) => {
     btn.addEventListener("click", () => {
       const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";

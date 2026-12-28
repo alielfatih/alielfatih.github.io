@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Markdown Viewer — Ali Elfatih</title>
+    <meta name="description" content="Clean, theme-aware GitHub-Flavored Markdown viewer for alielfatih.github.io and its hosted sub-repositories." />
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("ae_theme_pref");
+          if (t !== "light" && t !== "dark") {
+            t = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          document.documentElement.setAttribute("data-theme", t);
+          var l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("ae_lang_pref") || "en";
+          if (l !== "ar" && l !== "en") l = "en";
+          document.documentElement.lang = l;
+          document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="../css/tokens.css?v=5" />
+    <link rel="stylesheet" href="../css/base.css?v=5" />
+    <link rel="stylesheet" href="../css/md.css?v=5" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip.content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none">
+              <path d="M11 52.5L31.5 32" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" />
+              <path d="M29.2 29.7L50.5 8.5C53.8 14.8 52.2 23.8 45.2 30.8C41.4 34.6 36.8 36.3 32.3 35.4Z" fill="currentColor" fill-opacity="0.32" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+              <path d="M32 50H37.2L39.8 44.5L43.2 54.5L46 48.2L47.8 50H54" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-meta">
+            <span>Ali Elfatih</span>
+            <span class="brand-sub">Markdown Viewer</span>
+          </span>
+        </a>
+
+        <nav class="site-nav" data-site-nav aria-label="Primary">
+          <a class="nav-link" href="../" data-i18n="nav.portfolio">Portfolio</a>
+          <a class="nav-link" href="../projects/" data-i18n="nav.allProjects">All Projects</a>
+          <a class="nav-link is-active" href="./">Docs</a>
+          <a class="nav-link" href="../mycv/" target="_blank" rel="noopener noreferrer" data-i18n="nav.myCv">My CV</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="lang-btn" data-lang-toggle aria-label="Switch language to Arabic">عربي</button>
+          <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle color theme">
+            <span data-theme-icon></span>
+          </button>
+          <button type="button" class="icon-btn menu-toggle" data-menu-toggle aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="container md-shell">
+      <div class="md-bar">
+        <nav class="md-breadcrumbs" id="md-breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">alielfatih.github.io</a>
+          <span class="sep">/</span>
+          <span class="current">md</span>
+        </nav>
+        <div class="md-actions">
+          <button type="button" class="btn btn-sm btn-secondary" id="md-toggle-raw-btn" disabled>Raw</button>
+          <a class="btn btn-sm btn-ghost" id="md-open-raw-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Open Raw ↗</a>
+          <button type="button" class="btn btn-sm btn-secondary" id="md-copy-link-btn" disabled>Copy Link</button>
+          <button type="button" class="btn btn-sm btn-secondary" id="md-download-btn" disabled>Download .md</button>
+          <button type="button" class="btn btn-sm btn-primary" id="md-print-btn" disabled>Print</button>
+        </div>
+      </div>
+
+      <div class="md-layout no-toc" id="md-layout">
+        <section class="md-card" id="md-content-card" aria-live="polite">
+          <p style="color:var(--text-muted);">Loading Markdown…</p>
+        </section>
+
+        <aside class="md-toc" id="md-toc-aside" aria-label="On this page" hidden>
+          <h3>On This Page</h3>
+          <ul class="md-toc-list" id="md-toc-list"></ul>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="border-top:0;">
+          <span>alielfatih.github.io — Rendered Markdown Viewer</span>
+          <span class="mono" style="font-size:0.78rem;display:flex;gap:1rem;">
+            <a href="./">Hub</a>
+            <a href="./?src=/docs/MD_VIEWER.md">How it works</a>
+          </span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="../js/md-viewer.js?v=5"></script>
+  </body>
+</html>
